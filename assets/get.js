@@ -5,8 +5,9 @@
 (() => {
     const token = new URLSearchParams(window.location.search).get("ct") || "";
     // Tokens that name an ad, not an app, so every app's button may carry them:
-    // f<flight>-a<angle>[variant]-<placement> (f1-a1-ig, f1-a45-ig, f2-a3h-ig, f2-a6-us) and org-ig / org-fb.
-    const shared = /^(?:f[1-9][0-9]?-a[1-9][0-9]{0,2}[a-z]?-(?:ig|fb|us)|org-(?:ig|fb))$/;
+    // f<flight>-a<angle>[variant]-<placement> (f1-a1-ig, f1-a45-ig, f2-a3h-ig, f2-a6-us), org-ig / org-fb, and the
+    // Instagram story link stickers org-ig-st-<frame> (2026-12-06; the frame names a story, not the button's app).
+    const shared = /^(?:f[1-9][0-9]?-a[1-9][0-9]{0,2}[a-z]?-(?:ig|fb|us)|org-(?:ig|fb)|org-ig-st-(?:start|family|flag|math|english|robot|riddle))$/;
     document.querySelectorAll("a[data-campaign-app]").forEach((link) => {
         const app = link.dataset.campaignApp;
         // The October per-app ad sets (math-ig) stay on their own app, so a link never points at another app.
