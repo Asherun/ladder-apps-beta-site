@@ -27,10 +27,10 @@
     const suppliedCampaign = parameters.get('ct') || '';
     const qa = parameters.get('qa') === '1';
     // The same tokens get.js accepts (tests compare the two). Ad tokens fit every page:
-    // f<flight>-a<angle>[variant]-<placement> (f1-a1-ig, f2-a3h-ig, f2-a6-us), org-ig / org-fb (bio links) and the
+    // f<flight>-a<angle>[variant]-<placement> (f1-a1-ig, f2-a3h-ig, f2-a6-us), org-ig / org-fb / org-yt (bio links) and the
     // Instagram story link stickers org-ig-st-<frame> (2026-12-06), whose source is Instagram.
     // The October per-app tokens (math-ig) count only on their own app's pages and the all-games pages.
-    const sharedCampaign = /^(?:f[1-9][0-9]?-a[1-9][0-9]{0,2}[a-z]?-(ig|fb|us)|org-(ig|fb)|org-(ig)-st-(?:start|family|flag|math|english|robot|riddle))$/;
+    const sharedCampaign = /^(?:f[1-9][0-9]?-a[1-9][0-9]{0,2}[a-z]?-(ig|fb|us)|org-(ig|fb|yt)|org-(ig)-st-(?:start|family|flag|math|english|robot|riddle))$/;
     const appCampaign = /^(flag|math|english|robot|riddle)-(ig|fb)$/;
     const shared = sharedCampaign.exec(suppliedCampaign);
     const own = appCampaign.exec(suppliedCampaign);
@@ -39,7 +39,7 @@
     const campaign = accepted ? suppliedCampaign : 'none';
     // "us" names the US+CA audience cell, not a platform, so its source is Meta in general.
     const channel = accepted ? (shared ? shared[1] || shared[2] || shared[3] : own[2]) : '';
-    const source = { ig: 'instagram', fb: 'facebook', us: 'meta' }[channel] || 'unattributed';
+    const source = { ig: 'instagram', fb: 'facebook', yt: 'youtube', us: 'meta' }[channel] || 'unattributed';
     const apps = new Map([
         ['6802382851', 'flag'], ['6806677285', 'math'],
         ['6807340912', 'english'], ['6813171077', 'robot'], ['6835017597', 'riddle']
