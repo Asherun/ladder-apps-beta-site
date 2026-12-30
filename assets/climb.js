@@ -42,7 +42,7 @@ if (mode === 'android') {
 const label = navigator.share ? (he ? 'שליחת קישור' : 'Send link') :
 (he ? 'העתקת קישור' : 'Copy link');
 if (strip) find('.quick-title').textContent = he ? 'המשחקים זמינים לאייפון ולאייפד' : 'Our games are for iPhone and iPad';
-for (const icon of all('.game > a')) icon.replaceWith(...icon.childNodes);
+for (const icon of all('.game > a, .play > a')) icon.replaceWith(...icon.childNodes);
 for (const link of all('.picks a, .store .badge')) {
 let button = find('.share', link.parentNode);
 if (button) {
@@ -82,12 +82,18 @@ shot.setAttribute('aria-haspopup', 'dialog');
 shot.addEventListener('click', event => {
 if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
 event.preventDefault();
-const pic = find('picture', shot).cloneNode(true);
-find('source', pic).srcset = shot.dataset.large;
+const large = shot.dataset.large.split(' ');
+const row = find('div', viewer);
+row.replaceChildren(...all('picture', shot).map((picture, i) => {
+const pic = picture.cloneNode(true);
+find('source', pic).srcset = large[i];
 find('img', pic).loading = 'eager';
-find('div', viewer).replaceChildren(pic);
+find('img', pic).removeAttribute('style');
+return pic;
+}));
 shot.focus({preventScroll: true});
 viewer.showModal();
+row.scrollLeft = 0;
 });
 }
 }

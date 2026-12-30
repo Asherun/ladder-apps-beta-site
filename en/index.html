@@ -12,12 +12,12 @@
   <link rel="icon" type="image/svg+xml" sizes="any" href="../assets/logo/logo-small.svg">
   <link rel="apple-touch-icon" href="../assets/logo/apple-touch-icon.png">
   <link rel="preload" as="font" type="font/woff2" href="../assets/fonts/rubik-latin.woff2" crossorigin>
-  <link rel="stylesheet" href="../assets/climb.css?v=20261229-3">
-  <link rel="stylesheet" href="../assets/scene.css?v=20261229-3">
+  <link rel="stylesheet" href="../assets/climb.css?v=20261230-3">
+  <link rel="stylesheet" href="../assets/scene.css?v=20261230-3">
   <link rel="preload" as="image" type="image/avif" media="(max-width:759px)" href="../assets/climb/paper.avif" fetchpriority="high">
   <link rel="preload" as="image" type="image/avif" media="(min-width:760px)" href="../assets/climb/wood.avif" fetchpriority="high">
-  <script src="../assets/climb.js?v=20261229-1" defer></script>
-  <script src="../assets/scene.js?v=20261229-3" defer></script>
+  <script src="../assets/climb.js?v=20261230-3" defer></script>
+  <script src="../assets/scene.js?v=20261230-3" defer></script>
   <noscript><style>.plant{display:none}</style></noscript>
 
     <meta property="og:type" content="website">
@@ -85,12 +85,12 @@
       </button>
     </div>
   </section>
-  <section class="way" id="way" aria-labelledby="way-title">
+  <section class="way" id="way" aria-labelledby="games-title">
     <div class="wrap"><div class="section-head">
-        <h2 id="way-title">The climb</h2>
-        <p>Each child climbs at their own pace.</p>
+        <h2 id="games-title">A game at every stop</h2>
+        <p>Climb with the cat, each child at their own pace.</p>
       </div></div>
-    <!-- The scene: assets/scene.css and scene.js. Scrolling moves the cat up; each step below hangs a board on the ladder. -->
+    <!-- The scene: assets/scene.css and scene.js. Scrolling moves the cat up and the robot floats beside it; the icon of every game below stands on the ladder and opens the App Store. -->
     <div class="ascent"><div class="stage">
       <div class="sky" aria-hidden="true"><i class="sun"></i><div class="cloud c1"><svg viewBox="0 0 120 56" fill="currentColor"><path d="M22 54a20 20 0 0 1-2-40A30 30 0 0 1 76 12a21 21 0 0 1 24 12 16 16 0 0 1-2 30Z"/></svg></div><div class="cloud c2"><svg viewBox="0 0 120 56" fill="currentColor"><path d="M22 54a20 20 0 0 1-2-40A30 30 0 0 1 76 12a21 21 0 0 1 24 12 16 16 0 0 1-2 30Z"/></svg></div><div class="cloud c3"><svg viewBox="0 0 120 56" fill="currentColor"><path d="M22 54a20 20 0 0 1-2-40A30 30 0 0 1 76 12a21 21 0 0 1 24 12 16 16 0 0 1-2 30Z"/></svg></div><div class="cloud c4"><svg viewBox="0 0 120 56" fill="currentColor"><path d="M22 54a20 20 0 0 1-2-40A30 30 0 0 1 76 12a21 21 0 0 1 24 12 16 16 0 0 1-2 30Z"/></svg></div>
 <div class="land"><svg viewBox="0 0 1000 300" preserveAspectRatio="none"><path fill="#cfe6cf" d="M0 90Q240 10 520 84T1000 60V300H0Z"/><path fill="#a9d3a6" d="M0 170Q300 96 620 160T1000 140V300H0Z"/></svg>
@@ -110,234 +110,98 @@
 <g class="lids"><g><circle cx="179" cy="275" r="42" fill="url(#w)"/><g class="iris"><circle cx="179" cy="275" r="32" fill="url(#i)"/><circle cx="179" cy="276" r="19" fill="#111"/><circle cx="168" cy="263" r="12" fill="#fff"/><circle cx="191" cy="289" r="5" fill="#fff"/></g></g><g><circle cx="311" cy="275" r="42" fill="url(#w)"/><g class="iris"><circle cx="311" cy="275" r="32" fill="url(#i)"/><circle cx="311" cy="276" r="19" fill="#111"/><circle cx="300" cy="263" r="12" fill="#fff"/><circle cx="323" cy="289" r="5" fill="#fff"/></g></g></g>
 <path class="happy" d="M145 285q34-46 68 0M277 285q34-46 68 0" fill="none" stroke="#5a2a0c" stroke-width="9" stroke-linecap="round"/>
 <path d="M210 366q16 20 35 2q19 18 35-2" fill="none" stroke="#6b3412" stroke-width="5.5" stroke-linecap="round"/></g>
-<g class="arm-l"><image data-href="../assets/climb/scene/cat-arm.webp" x="110" y="426" width="60" height="165" /></g><g class="arm-r"><g transform="translate(482 0) scale(-1 1)"><image data-href="../assets/climb/scene/cat-arm.webp" x="110" y="426" width="60" height="165" /></g></g></svg></div>
+<g class="arm-l"><image data-href="../assets/climb/scene/cat-arm.webp" x="110" y="426" width="60" height="165" /></g><g class="arm-r"><g transform="translate(482 0) scale(-1 1)"><image data-href="../assets/climb/scene/cat-arm.webp" x="110" y="426" width="60" height="165" /></g></g></svg>
+        <!-- The Confused Robot has his own game, so he floats beside the ladder and never climbs it. -->
+        <div class="friend"><div class="bob"><svg viewBox="0 0 761 1765"><image data-href="../assets/climb/scene/balloon.webp" width="761" height="900"/></svg>
+<svg class="hang" viewBox="0 0 761 1765"><path class="rope" d="M207 1322 238 676M549 1322 523 676"/>
+<image data-href="../assets/climb/scene/basket.webp" x="70" y="1297" width="620" height="462"/>
+<g transform="translate(50 848) scale(1.1)"><image data-href="../assets/climb/scene/robot-body.webp" x="137" y="330" width="326" height="418"/></g>
+<path class="rope" d="M124 1350 150 690M637 1350 611 690"/><path class="ring" d="M150 684h.1M611 684h.1"/>
+<g transform="translate(50 848) scale(1.1)"><g class="hold"><image data-href="../assets/climb/scene/robot-arm-l.webp" x="132" y="396" width="80" height="261"/></g>
+<g class="face"><g class="nod"><image data-href="../assets/climb/scene/robot-head.webp" x="85" y="-30" width="430" height="382"/><g class="shut" fill="#ecd9c4"><circle cx="214" cy="219" r="46"/><circle cx="393" cy="219" r="46"/></g></g></g>
+<g class="wave"><image data-href="../assets/climb/scene/robot-arm-r.webp" x="369" y="396" width="101" height="266"/><g class="ask"><image data-href="../assets/climb/scene/robot-sign.webp" x="310" y="447" width="220" height="193"/><text x="420" y="554">?</text></g></g></g>
+<g clip-path="url(#rim)"><image data-href="../assets/climb/scene/basket.webp" x="70" y="1297" width="620" height="462"/></g><clipPath id="rim"><path d="M50 1378 70 1380Q380 1443 690 1384L710 1382V1765H50Z"/></clipPath></svg></div></div></div>
       <ol class="steps" role="list">
           <li id="step-1" tabindex="-1">
             <div class="step-text">
-              <h3>Get curious</h3>
-              <p>Which flags do you know? Which ones are new to you?</p>
-              <small>From Flag Ladder</small>
+              <small class="stop">Get curious</small>
+              <article class="play" id="slide-flag" aria-labelledby="slide-title-flag"><a class="app-store-badge" href="https://apps.apple.com/app/id6802382851" aria-label="Flag Ladder, Download on the App Store" tabindex="-1" aria-hidden="true"><picture class="app-icon"><source type="image/avif" srcset="../assets/climb/flag-168.avif"><img src="../assets/climb/flag-168.jpg" alt="" width="168" height="168" loading="lazy"></picture></a><h3 id="slide-title-flag"><a href="flag/">Flag Ladder</a></h3><p>Learn to spot 194 flags on 20 journeys around the world.</p>
+          <strong>First 5 journeys free</strong><div class="store"><a class="badge app-store-badge" href="https://apps.apple.com/app/id6802382851" aria-label="Flag Ladder, Download on the App Store"><img src="../assets/app-store/download-en.svg" width="144" height="48" alt="Download on the App Store"></a><button class="share" type="button"></button></div></article>
             </div>
-            <a class="shot" aria-label="Enlarge screenshot from Flag Ladder" data-large="../assets/climb/img/flag-map-720.avif" href="../assets/climb/img/flag-map-540.jpg">
+            <a class="shot" aria-label="Enlarge screenshot from Flag Ladder" data-large="../assets/climb/img/flag-play-720.avif ../assets/climb/img/flag-map-720.avif ../assets/climb/img/flag-boss-720.avif" href="../assets/climb/img/flag-play-540.jpg">
+              <picture><source type="image/avif" srcset="../assets/climb/img/flag-play-360.avif"><img src="../assets/climb/img/flag-play-540.jpg" width="540" height="1173" alt="A pilot cat on the ladder under the flag of Israel, with four answers below" style="object-position:50% 30%" loading="lazy" decoding="async"></picture>
               <picture><source type="image/avif" srcset="../assets/climb/img/flag-map-360.avif"><img src="../assets/climb/img/flag-map-540.jpg" width="540" height="1173" alt="The first journey is open on the map of familiar flags." style="object-position:50% 48%" loading="lazy" decoding="async"></picture>
+              <picture><source type="image/avif" srcset="../assets/climb/img/flag-boss-360.avif"><img src="../assets/climb/img/flag-boss-540.jpg" width="540" height="1173" alt="The travelling globe suggests looking at the colours again" style="object-position:50% 45%" loading="lazy" decoding="async"></picture>
               <span><svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6M10 7v6M7 10h6"/></svg></span>
             </a>
           </li>
           <li id="step-2" tabindex="-1">
             <div class="step-text">
-              <h3>Learn</h3>
-              <p>Listen to the word “dog” and choose what it means in Hebrew.</p>
-              <small>From English Ladder</small>
+              <small class="stop">Learn</small>
+              <article class="play" id="slide-math" aria-labelledby="slide-title-math"><a class="app-store-badge" href="https://apps.apple.com/app/id6806677285" aria-label="Math Ladder, Download on the App Store" tabindex="-1" aria-hidden="true"><picture class="app-icon"><source type="image/avif" srcset="../assets/climb/math-168.avif"><img src="../assets/climb/math-168.jpg" alt="" width="168" height="168" loading="lazy"></picture></a><h3 id="slide-title-math"><a href="math/">Math Ladder</a></h3><p>Practice arithmetic across 50 stages.</p>
+          <strong>First 5 stages free</strong><div class="store"><a class="badge app-store-badge" href="https://apps.apple.com/app/id6806677285" aria-label="Math Ladder, Download on the App Store"><img src="../assets/app-store/download-en.svg" width="144" height="48" alt="Download on the App Store"></a><button class="share" type="button"></button></div></article>
             </div>
-            <a class="shot" aria-label="Enlarge screenshot from English Ladder" data-large="../assets/climb/img/english-play-720.avif" href="../assets/climb/img/english-play-540.jpg">
-              <picture><source type="image/avif" srcset="../assets/climb/img/english-play-360.avif"><img src="../assets/climb/img/english-play-540.jpg" width="540" height="1173" alt="A cat on the ladder, a button to hear “dog” and four answers in Hebrew." style="object-position:50% 86%" loading="lazy" decoding="async"></picture>
+            <a class="shot" aria-label="Enlarge screenshot from Math Ladder" data-large="../assets/climb/img/math-play-720.avif ../assets/climb/img/math-boss-720.avif ../assets/climb/img/math-map-720.avif" href="../assets/climb/img/math-play-540.jpg">
+              <picture><source type="image/avif" srcset="../assets/climb/img/math-play-360.avif"><img src="../assets/climb/img/math-play-540.jpg" width="540" height="1173" alt="The cat on the ladder under 7 + 2, with four answers below" style="object-position:50% 55%" loading="lazy" decoding="async"></picture>
+              <picture><source type="image/avif" srcset="../assets/climb/img/math-boss-360.avif"><img src="../assets/climb/img/math-boss-540.jpg" width="540" height="1173" alt="The number monster invites you to try again. A hint button sits below the question." style="object-position:50% 64%" loading="lazy" decoding="async"></picture>
+              <picture><source type="image/avif" srcset="../assets/climb/img/math-map-360.avif"><img src="../assets/climb/img/math-map-540.jpg" width="540" height="1173" alt="The map of stages in Math Ladder" style="object-position:50% 42%" loading="lazy" decoding="async"></picture>
               <span><svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6M10 7v6M7 10h6"/></svg></span>
             </a>
           </li>
           <li id="step-3" tabindex="-1">
             <div class="step-text">
-              <h3>Practice</h3>
-              <p>What do you add to nine to make ten? The game offers a hint.</p>
-              <small>From Math Ladder</small>
+              <small class="stop">Practice</small>
+              <article class="play" id="slide-english" aria-labelledby="slide-title-english"><a class="app-store-badge" href="https://apps.apple.com/app/id6807340912" aria-label="English Ladder, Download on the App Store" tabindex="-1" aria-hidden="true"><picture class="app-icon"><source type="image/avif" srcset="../assets/climb/english-168.avif"><img src="../assets/climb/english-168.jpg" alt="" width="168" height="168" loading="lazy"></picture></a><h3 id="slide-title-english"><a href="english/">English Ladder</a></h3><p>Explore over 400 English words across 50 topics.</p>
+          <strong>First 5 topics free</strong><div class="store"><a class="badge app-store-badge" href="https://apps.apple.com/app/id6807340912" aria-label="English Ladder, Download on the App Store"><img src="../assets/app-store/download-en.svg" width="144" height="48" alt="Download on the App Store"></a><button class="share" type="button"></button></div></article>
             </div>
-            <a class="shot" aria-label="Enlarge screenshot from Math Ladder" data-large="../assets/climb/img/math-boss-720.avif" href="../assets/climb/img/math-boss-540.jpg">
-              <picture><source type="image/avif" srcset="../assets/climb/img/math-boss-360.avif"><img src="../assets/climb/img/math-boss-540.jpg" width="540" height="1173" alt="The number monster invites you to try again. A hint button sits below the question." style="object-position:50% 64%" loading="lazy" decoding="async"></picture>
+            <a class="shot" aria-label="Enlarge screenshot from English Ladder" data-large="../assets/climb/img/english-play-720.avif ../assets/climb/img/english-boss-720.avif ../assets/climb/img/english-map-720.avif" href="../assets/climb/img/english-play-540.jpg">
+              <picture><source type="image/avif" srcset="../assets/climb/img/english-play-360.avif"><img src="../assets/climb/img/english-play-540.jpg" width="540" height="1173" alt="A cat on the ladder, a button to hear “dog” and four answers in Hebrew." style="object-position:50% 86%" loading="lazy" decoding="async"></picture>
+              <picture><source type="image/avif" srcset="../assets/climb/img/english-boss-360.avif"><img src="../assets/climb/img/english-boss-540.jpg" width="540" height="1173" alt="The word dragon suggests reading the question again" style="object-position:50% 45%" loading="lazy" decoding="async"></picture>
+              <picture><source type="image/avif" srcset="../assets/climb/img/english-map-360.avif"><img src="../assets/climb/img/english-map-540.jpg" width="540" height="1173" alt="The map of topics in English Ladder" style="object-position:50% 42%" loading="lazy" decoding="async"></picture>
               <span><svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6M10 7v6M7 10h6"/></svg></span>
             </a>
           </li>
           <li id="step-4" tabindex="-1">
             <div class="step-text">
-              <h3>Try again</h3>
-              <p>Picked the white hexagon? Read or listen to find out why the dotted one fits.</p>
-              <small>From Riddle Ladder</small>
+              <small class="stop">Try again</small>
+              <article class="play" id="slide-riddle" aria-labelledby="slide-title-riddle"><a class="app-store-badge" href="https://apps.apple.com/app/id6835017597" aria-label="Riddle Ladder, Download on the App Store" tabindex="-1" aria-hidden="true"><picture class="app-icon"><source type="image/avif" srcset="../assets/climb/riddle-168.avif"><img src="../assets/climb/riddle-168.jpg" alt="" width="168" height="168" loading="lazy"></picture></a><h3 id="slide-title-riddle"><a href="riddle/">Riddle Ladder</a></h3><p>Logic puzzles for ages 7–8, with recorded explanations that work offline.</p>
+          <strong>Free to start</strong><div class="store"><a class="badge app-store-badge" href="https://apps.apple.com/app/id6835017597" aria-label="Riddle Ladder, Download on the App Store"><img src="../assets/app-store/download-en.svg" width="144" height="48" alt="Download on the App Store"></a><button class="share" type="button"></button></div></article>
             </div>
-            <a class="shot" aria-label="Enlarge screenshot from Riddle Ladder" data-large="../assets/climb/img/riddle-explain-720.avif" href="../assets/climb/img/riddle-explain-540.jpg">
+            <a class="shot" aria-label="Enlarge screenshot from Riddle Ladder" data-large="../assets/climb/img/riddle-explain-720.avif ../assets/climb/img/riddle-riddle-720.avif ../assets/climb/img/riddle-ziki-720.avif" href="../assets/climb/img/riddle-explain-540.jpg">
               <picture><source type="image/avif" srcset="../assets/climb/img/riddle-explain-360.avif"><img src="../assets/climb/img/riddle-explain-540.jpg" width="540" height="1174" alt="The explanation shows that each column has one pattern. The dotted column needs a dotted hexagon." style="object-position:50% 95%" loading="lazy" decoding="async"></picture>
+              <picture><source type="image/avif" srcset="../assets/climb/img/riddle-riddle-360.avif"><img src="../assets/climb/img/riddle-riddle-540.jpg" width="540" height="1173" alt="A shape riddle: nine boxes, one with a question mark" style="object-position:50% 62%" loading="lazy" decoding="async"></picture>
+              <picture><source type="image/avif" srcset="../assets/climb/img/riddle-ziki-360.avif"><img src="../assets/climb/img/riddle-ziki-540.jpg" width="540" height="1173" alt="A pattern riddle with three answers" style="object-position:50% 60%" loading="lazy" decoding="async"></picture>
               <span><svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6M10 7v6M7 10h6"/></svg></span>
             </a>
           </li>
           <li id="step-5" tabindex="-1">
             <div class="step-text">
+              <small class="stop">Help the robot</small>
+              <article class="play" id="slide-robot" aria-labelledby="slide-title-robot"><a class="app-store-badge" href="https://apps.apple.com/app/id6813171077" aria-label="The Confused Robot, Download on the App Store" tabindex="-1" aria-hidden="true"><picture class="app-icon"><source type="image/avif" srcset="../assets/climb/robot-168.avif"><img src="../assets/climb/robot-168.jpg" alt="" width="168" height="168" loading="lazy"></picture></a><h3 id="slide-title-robot"><a href="robot/">The Confused Robot</a></h3><p>Help the robot sort fact from fiction in 12 worlds of science.</p>
+          <strong>First 2 worlds free</strong><div class="store"><a class="badge app-store-badge" href="https://apps.apple.com/app/id6813171077" aria-label="The Confused Robot, Download on the App Store"><img src="../assets/app-store/download-en.svg" width="144" height="48" alt="Download on the App Store"></a><button class="share" type="button"></button></div></article>
+            </div>
+            <a class="shot" aria-label="Enlarge the screens from The Confused Robot" data-large="../assets/climb/img/robot-question-720.avif ../assets/climb/img/robot-door-720.avif ../assets/climb/img/robot-worlds-720.avif" href="../assets/climb/img/robot-question-540.jpg">
+              <picture><source type="image/avif" srcset="../assets/climb/img/robot-question-360.avif"><img src="../assets/climb/img/robot-question-540.jpg" width="540" height="1173" alt="The robot in its factory under the sentence “The Sun is a star”, with signs for true and false" style="object-position:50% 28%" loading="lazy" decoding="async"></picture>
+              <picture><source type="image/avif" srcset="../assets/climb/img/robot-door-360.avif"><img src="../assets/climb/img/robot-door-540.jpg" width="540" height="1173" alt="The vault door between the robot’s worlds" style="object-position:50% 40%" loading="lazy" decoding="async"></picture>
+              <picture><source type="image/avif" srcset="../assets/climb/img/robot-worlds-360.avif"><img src="../assets/climb/img/robot-worlds-540.jpg" width="540" height="1173" alt="The robot in the music studio, with the factory’s worlds below" style="object-position:50% 55%" loading="lazy" decoding="async"></picture>
+              <span><svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6M10 7v6M7 10h6"/></svg></span>
+            </a>
+          </li>
+          <li id="step-6" tabindex="-1">
+            <div class="step-text">
               <h3>Reach the goal</h3>
               <p>After all that practice, it feels good to see “Stage 1 complete!”</p>
               <small>From Math Ladder</small>
             </div>
-            <a class="shot" aria-label="Enlarge screenshot from Math Ladder" data-large="../assets/climb/img/math-done-720.avif" href="../assets/climb/img/math-done-540.jpg">
+            <a class="shot" aria-label="Enlarge screenshot from Math Ladder" data-large="../assets/climb/img/math-done-720.avif ../assets/climb/img/flag-done-720.avif ../assets/climb/img/english-done-720.avif" href="../assets/climb/img/math-done-540.jpg">
               <picture><source type="image/avif" srcset="../assets/climb/img/math-done-360.avif"><img src="../assets/climb/img/math-done-540.jpg" width="540" height="818" alt="A finished stage in Math Ladder. The cat wears a professor’s cap." loading="lazy" decoding="async"></picture>
+              <picture><source type="image/avif" srcset="../assets/climb/img/flag-done-360.avif"><img src="../assets/climb/img/flag-done-540.jpg" width="540" height="1173" alt="Flag Ladder: journey 1 complete" style="object-position:50% 34%" loading="lazy" decoding="async"></picture>
+              <picture><source type="image/avif" srcset="../assets/climb/img/english-done-360.avif"><img src="../assets/climb/img/english-done-540.jpg" width="540" height="1173" alt="English Ladder: topic 1 complete" style="object-position:50% 34%" loading="lazy" decoding="async"></picture>
               <span><svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6M10 7v6M7 10h6"/></svg></span>
             </a>
           </li>
         </ol>
     </div></div>
-  </section>
-  <section class="catalog wrap" id="games" aria-labelledby="games-title">
-    <div class="section-head">
-      <h2 id="games-title">Our games</h2>
-      <p>Try a question before you download.</p>
-    </div>
-    <!-- The builder uses these cards for the quick links and the family page. -->
-    <div class="games">
-      <article class="game" id="slide-flag" aria-labelledby="slide-title-flag">
-        <a class="app-store-badge" href="https://apps.apple.com/app/id6802382851" aria-label="Flag Ladder, Download on the App Store" tabindex="-1" aria-hidden="true"><picture class="app-icon"><source type="image/avif" srcset="../assets/climb/flag-168.avif"><img src="../assets/climb/flag-168.jpg" alt="" width="168" height="168" loading="lazy"></picture></a>
-        <div class="about">
-          <h3 id="slide-title-flag"><a href="flag/">Flag Ladder</a></h3>
-          <p>Learn to spot 194 flags on 20 journeys around the world.</p>
-          <strong>First 5 journeys free</strong>
-        </div>
-        <div class="store"><a class="badge app-store-badge" href="https://apps.apple.com/app/id6802382851" aria-label="Flag Ladder, Download on the App Store"><img src="../assets/app-store/download-en.svg" width="144" height="48" alt="Download on the App Store"></a><button class="share" type="button"></button></div>
-        <img width="148" height="148" class="qr" loading="lazy" src="../assets/climb/qr/flag-en.svg" alt="Scan with an iPhone to download Flag Ladder">
-        <details class="peek">
-          <summary aria-label="Try a question from Flag Ladder">Try it <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></summary>
-          <div class="quiz">
-            <div class="sample">
-              <picture>
-                <source type="image/avif" srcset="../assets/climb/img/flag-360.avif 360w, ../assets/climb/img/flag-600.avif 600w" sizes="(min-width:760px) 260px, 78vw">
-                <img width="480" height="576" src="../assets/climb/img/flag-480.jpg" alt="A white flag with two blue stripes and a blue Star of David in the middle." loading="lazy">
-              </picture>
-            </div>
-            <div class="solve">
-              <h4>Whose flag is this?</h4>
-              <div class="choices" role="group" aria-label="Choose an answer">
-                <button type="button" aria-pressed="false" data-right>Israel</button>
-                <button type="button" aria-pressed="false">Greece</button>
-                <button type="button" aria-pressed="false">United Kingdom</button>
-                <button type="button" aria-pressed="false">United States</button>
-              </div>
-              <p class="feedback" role="status" data-hint="Look at the symbol between the stripes."></p>
-              <details class="solution"><summary>Show the answer</summary><p>It’s the flag of Israel. The blue star is the Star of David.</p></details>
-              <a class="more" href="flag/">More about Flag Ladder <svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12H4l6-6m-6 6 6 6"/></svg></a>
-            </div>
-          </div>
-        </details>
-      </article>
-      <article class="game" id="slide-math" aria-labelledby="slide-title-math">
-        <a class="app-store-badge" href="https://apps.apple.com/app/id6806677285" aria-label="Math Ladder, Download on the App Store" tabindex="-1" aria-hidden="true"><picture class="app-icon"><source type="image/avif" srcset="../assets/climb/math-168.avif"><img src="../assets/climb/math-168.jpg" alt="" width="168" height="168" loading="lazy"></picture></a>
-        <div class="about">
-          <h3 id="slide-title-math"><a href="math/">Math Ladder</a></h3>
-          <p>Practice arithmetic across 50 stages.</p>
-          <strong>First 5 stages free</strong>
-        </div>
-        <div class="store"><a class="badge app-store-badge" href="https://apps.apple.com/app/id6806677285" aria-label="Math Ladder, Download on the App Store"><img src="../assets/app-store/download-en.svg" width="144" height="48" alt="Download on the App Store"></a><button class="share" type="button"></button></div>
-        <img width="148" height="148" class="qr" loading="lazy" src="../assets/climb/qr/math-en.svg" alt="Scan with an iPhone to download Math Ladder">
-        <details class="peek">
-          <summary aria-label="Try a question from Math Ladder">Try it <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></summary>
-          <div class="quiz">
-            <div class="sample">
-              <picture>
-                <source type="image/avif" srcset="../assets/climb/img/math-360.avif 360w, ../assets/climb/img/math-600.avif 600w" sizes="(min-width:760px) 260px, 78vw">
-                <img width="480" height="576" src="../assets/climb/img/math-480.jpg" alt="The ladder shows seven plus two." loading="lazy">
-              </picture>
-            </div>
-            <div class="solve">
-              <h4>What’s the sum?</h4>
-              <div class="choices" role="group" aria-label="Choose an answer">
-                <button type="button" aria-pressed="false">7</button>
-                <button type="button" aria-pressed="false" data-right>9</button>
-                <button type="button" aria-pressed="false">5</button>
-                <button type="button" aria-pressed="false">3</button>
-              </div>
-              <p class="feedback" role="status" data-hint="Start at seven and count up two steps."></p>
-              <details class="solution"><summary>Show the answer</summary><p>One more than seven is eight. Add one more and you get nine.</p></details>
-              <a class="more" href="math/">More about Math Ladder <svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12H4l6-6m-6 6 6 6"/></svg></a>
-            </div>
-          </div>
-        </details>
-      </article>
-      <article class="game" id="slide-english" aria-labelledby="slide-title-english">
-        <a class="app-store-badge" href="https://apps.apple.com/app/id6807340912" aria-label="English Ladder, Download on the App Store" tabindex="-1" aria-hidden="true"><picture class="app-icon"><source type="image/avif" srcset="../assets/climb/english-168.avif"><img src="../assets/climb/english-168.jpg" alt="" width="168" height="168" loading="lazy"></picture></a>
-        <div class="about">
-          <h3 id="slide-title-english"><a href="english/">English Ladder</a></h3>
-          <p>Explore over 400 English words across 50 topics.</p>
-          <strong>First 5 topics free</strong>
-        </div>
-        <div class="store"><a class="badge app-store-badge" href="https://apps.apple.com/app/id6807340912" aria-label="English Ladder, Download on the App Store"><img src="../assets/app-store/download-en.svg" width="144" height="48" alt="Download on the App Store"></a><button class="share" type="button"></button></div>
-        <img width="148" height="148" class="qr" loading="lazy" src="../assets/climb/qr/english-en.svg" alt="Scan with an iPhone to download English Ladder">
-        <details class="peek">
-          <summary aria-label="Try a question from English Ladder">Try it <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></summary>
-          <div class="quiz">
-            <div class="sample">
-              <picture>
-                <source type="image/avif" srcset="../assets/climb/img/english-360.avif 360w, ../assets/climb/img/english-600.avif 600w" sizes="(min-width:760px) 260px, 78vw">
-                <img width="480" height="576" src="../assets/climb/img/english-480.jpg" alt="The word “dog” above a cat in a wizard’s hat." loading="lazy">
-              </picture>
-            </div>
-            <div class="solve">
-              <h4>Which Hebrew word means “dog”?</h4>
-              <div class="choices" role="group" aria-label="Choose an answer" lang="he" dir="rtl">
-                <button type="button" aria-pressed="false">שמש</button>
-                <button type="button" aria-pressed="false" data-right>כלב</button>
-                <button type="button" aria-pressed="false">שלום</button>
-                <button type="button" aria-pressed="false">ציפור</button>
-              </div>
-              <p class="feedback" role="status" data-hint="This animal wags its tail."></p>
-              <details class="solution"><summary>Show the answer</summary><p>The Hebrew word for “dog” is <bdi lang="he">כלב</bdi>.</p></details>
-              <a class="more" href="english/">More about English Ladder <svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12H4l6-6m-6 6 6 6"/></svg></a>
-            </div>
-          </div>
-        </details>
-      </article>
-      <article class="game" id="slide-riddle" aria-labelledby="slide-title-riddle">
-        <a class="app-store-badge" href="https://apps.apple.com/app/id6835017597" aria-label="Riddle Ladder, Download on the App Store" tabindex="-1" aria-hidden="true"><picture class="app-icon"><source type="image/avif" srcset="../assets/climb/riddle-168.avif"><img src="../assets/climb/riddle-168.jpg" alt="" width="168" height="168" loading="lazy"></picture></a>
-        <div class="about">
-          <h3 id="slide-title-riddle"><a href="riddle/">Riddle Ladder</a></h3>
-          <p>Logic puzzles for ages 7–8, with recorded explanations that work offline.</p>
-          <strong>Free to start</strong>
-        </div>
-        <div class="store"><a class="badge app-store-badge" href="https://apps.apple.com/app/id6835017597" aria-label="Riddle Ladder, Download on the App Store"><img src="../assets/app-store/download-en.svg" width="144" height="48" alt="Download on the App Store"></a><button class="share" type="button"></button></div>
-        <img width="148" height="148" class="qr" loading="lazy" src="../assets/climb/qr/riddle-en.svg" alt="Scan with an iPhone to download Riddle Ladder">
-        <details class="peek">
-          <summary aria-label="Try a question from Riddle Ladder">Try it <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></summary>
-          <div class="quiz puzzle">
-            <div class="sample">
-              <picture>
-                <source type="image/avif" srcset="../assets/climb/img/riddle-360.avif 360w, ../assets/climb/img/riddle-600.avif 600w" sizes="(min-width:760px) 260px, 78vw">
-                <img width="480" height="576" src="../assets/climb/img/riddle-480.jpg" alt="From left to right, row one has a striped diamond, a white hexagon and a dotted square. Row two has a striped hexagon, a white square and a dotted diamond. Row three has a striped square, a white diamond and a gap." loading="lazy">
-              </picture>
-            </div>
-            <div class="solve">
-              <h4>Which shape is missing?</h4>
-              <div class="choices" role="group" aria-label="Choose an answer">
-                <button type="button" aria-pressed="false">Dotted diamond</button>
-                <button type="button" aria-pressed="false">White diamond</button>
-                <button type="button" aria-pressed="false" data-right>Dotted hexagon</button>
-                <button type="button" aria-pressed="false">White hexagon</button>
-              </div>
-              <p class="feedback" role="status" data-hint="Check the shapes in the row and the pattern in the column."></p>
-              <details class="solution"><summary>Show the answer</summary><p>Each row needs a diamond, a hexagon and a square. Each column has one pattern. The missing piece is a dotted hexagon.</p></details>
-              <a class="more" href="riddle/">More about Riddle Ladder <svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12H4l6-6m-6 6 6 6"/></svg></a>
-            </div>
-          </div>
-        </details>
-      </article>
-      <article class="game world" id="slide-robot" aria-labelledby="slide-title-robot">
-        <a class="app-store-badge" href="https://apps.apple.com/app/id6813171077" aria-label="The Confused Robot, Download on the App Store" tabindex="-1" aria-hidden="true"><picture class="app-icon"><source type="image/avif" srcset="../assets/climb/robot-168.avif"><img src="../assets/climb/robot-168.jpg" alt="" width="168" height="168" loading="lazy"></picture></a>
-        <div class="about">
-          <h3 id="slide-title-robot"><a href="robot/">The Confused Robot</a></h3>
-          <p>Help the robot sort fact from fiction in 12 worlds of science.</p>
-          <strong>First 2 worlds free</strong>
-        </div>
-        <div class="store"><a class="badge app-store-badge" href="https://apps.apple.com/app/id6813171077" aria-label="The Confused Robot, Download on the App Store"><img src="../assets/app-store/download-en.svg" width="144" height="48" alt="Download on the App Store"></a><button class="share" type="button"></button></div>
-        <img width="148" height="148" class="qr" loading="lazy" src="../assets/climb/qr/robot-en.svg" alt="Scan with an iPhone to download The Confused Robot">
-        <!-- The robot has its own world, so its question waits in its factory and not on the ladder. -->
-        <div class="plant" id="robot-play" data-facts="[[&quot;A seahorse is&quot;, &quot;a kind of horse.&quot;, 0, &quot;Despite its name and the shape of its head, a seahorse is a fish.&quot;], [&quot;A horse can doze&quot;, &quot;while standing.&quot;, 1, &quot;Horses can experience some stages of sleep while standing.&quot;], [&quot;Clouds are made&quot;, &quot;of cotton wool.&quot;, 0, &quot;Clouds contain tiny water droplets or ice crystals suspended in the air.&quot;], [&quot;A butterfly has&quot;, &quot;six legs.&quot;, 1, &quot;A butterfly is an insect, and insects have six legs.&quot;]]">
-      <picture><source media="(max-width:45em)" srcset="../assets/climb/scene/factory-tall.webp"><img src="../assets/climb/scene/factory-wide.webp" width="1536" height="1024" alt="" loading="lazy" decoding="async"></picture>
-      <i class="lamp yes" aria-hidden="true"></i><i class="lamp no" aria-hidden="true"></i>
-      <svg class="bot" viewBox="-240 -40 870 790" role="img" aria-label="Confused Robot on the factory belt, holding a sign with a statement">
-<g fill="#0b1f1b"><ellipse cx="300" cy="742" rx="172" ry="15" opacity=".22"/><ellipse cx="300" cy="742" rx="138" ry="9" opacity=".3"/></g>
-<g class="arm-l"><image data-href="../assets/climb/scene/robot-arm-l.webp" x="132" y="396" width="80" height="261" /></g>
-<image data-href="../assets/climb/scene/robot-body.webp" x="137" y="330" width="326" height="418" />
-<g class="sign" transform="rotate(-4 0 250)"><image data-href="../assets/climb/scene/robot-sign.webp" x="-238" y="-14" width="480" height="421" /><text x="-68" y="100">A seahorse is</text><text x="-68" y="156">a kind of horse.</text></g>
-<g class="arm-r"><image data-href="../assets/climb/scene/robot-arm-r.webp" x="369" y="396" width="101" height="266" /></g>
-<g class="head"><image data-href="../assets/climb/scene/robot-head.webp" x="85" y="-30" width="430" height="382" /><g class="eyelids" fill="#ecd9c4"><circle cx="214" cy="219" r="46"/><circle cx="393" cy="219" r="46"/></g></g></svg>
-      <div class="console"><div>
-        <h4>The robot is mixed up. Can you help?</h4><p class="say">Read the sign and choose.</p><p class="fact" aria-live="polite">A seahorse is a kind of horse.</p>
-        <div class="answers" role="group" aria-label="Choose an answer"><button type="button" data-a="1">True <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="m5 13 4.5 4.5L19 7"/></svg></button><button type="button" data-a="0">False <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="m5 13 4.5 4.5L19 7"/></svg></button></div>
-        <p class="why" role="status"></p>
-        <button class="next-fact" type="button">Another one</button>
-      </div></div>
-    </div>
-      </article>
-    </div>
   </section>
   <div class="parent-area" id="parents">
     <div class="wrap info">
