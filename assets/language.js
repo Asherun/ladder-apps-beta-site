@@ -14,6 +14,8 @@
     }
     const page = route(current);
     if (page === null) return;
+    const token = current.searchParams.get('ct') || '';
+    const campaign = token.length <= 30 && /^(?:f[1-9][0-9]?-a[1-9][0-9]{0,2}[a-z]?-(?:ig|fb|us)|org-(?:ig|fb|yt)|org-ig-st-(?:start|family|flag|math|english|robot|riddle)|(?:flag|math|english|robot|riddle)-(?:ig|fb))$/.test(token) ? token : '';
     const currentLanguage = document.documentElement.lang === 'he' ? 'he' : 'en';
     let settle, finished = false, timer, controller;
     window.ladderLocaleReady = new Promise(resolve => { settle = resolve; });
@@ -38,6 +40,8 @@
                 url.search = current.search;
                 url.hash = current.hash;
             }
+            // The approved campaign tokens (see get.js) stay with a reader who opens another page about the games.
+            if (campaign && !manual && !/^(privacy|terms|beta)\//.test(route(url))) url.searchParams.set('ct', campaign);
             url.searchParams.set('lang', selected);
             link.href = url.href;
         });

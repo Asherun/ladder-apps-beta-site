@@ -1,30 +1,148 @@
 <!doctype html>
 <html lang="he" dir="rtl">
 <head>
-    <meta charset="utf-8"><meta name="apple-itunes-app" content="app-id=6802382851"><meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="מרכז התמיכה של סולם הדגלים: רכישה, שחזור, התקדמות ו־Game Center.">
-    <title>תמיכה בסולם הדגלים | משחקי הסולם</title>
-    <link rel="canonical" href="https://asherun.github.io/ladder-apps-beta-site/flag/">
-    <meta property="og:type" content="website"><meta property="og:site_name" content="משחקי הסולם"><meta property="og:locale" content="he_IL"><meta property="og:locale:alternate" content="en_US">
-    <meta property="og:title" content="סולם הדגלים | משחקי הסולם"><meta property="og:description" content="מזהים דגלים ומדינות במסעות קצרים שמתקדמים מסביב לעולם."><meta property="og:url" content="https://asherun.github.io/ladder-apps-beta-site/flag/">
-    <meta property="og:image" content="https://asherun.github.io/ladder-apps-beta-site/assets/beta-family-hero.jpg"><meta property="og:image:secure_url" content="https://asherun.github.io/ladder-apps-beta-site/assets/beta-family-hero.jpg"><meta property="og:image:type" content="image/jpeg"><meta property="og:image:width" content="1800"><meta property="og:image:height" content="900"><meta property="og:image:alt" content="סולם הדגלים לצד סולם החשבון וסולם האנגלית">
-    <meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="סולם הדגלים | משחקי הסולם"><meta name="twitter:description" content="מזהים דגלים ומדינות במסעות קצרים שמתקדמים מסביב לעולם."><meta name="twitter:image" content="https://asherun.github.io/ladder-apps-beta-site/assets/beta-family-hero.jpg"><meta name="twitter:image:alt" content="סולם הדגלים לצד סולם החשבון וסולם האנגלית">
-    <link rel="icon" href="../assets/flag-ladder-64.png"><link rel="stylesheet" href="../assets/styles.css?v=20261022-1"><script src="../assets/site.js?v=20261022-1" defer></script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#fefefe">
+  <meta name="apple-itunes-app" content="app-id=6802382851">
+  <title>סולם הדגלים | מידע ותמיכה | משחקי הסולם</title>
+  <meta name="description" content="מזהים 194 דגלים ב־20 מסעות קצרים מסביב לעולם. חמשת המסעות הראשונים בחינם. כאן תמצאו עזרה ברכישה, בשחזור ובהתקדמות בין מכשירים.">
+  <link rel="canonical" href="https://asherun.github.io/ladder-apps-beta-site/flag/">
+  <link rel="icon" href="../assets/flag-ladder-64.png">
+  <link rel="preload" as="font" type="font/woff2" href="../assets/fonts/rubik-hebrew.woff2" crossorigin>
+  <link rel="stylesheet" href="../assets/climb.css?v=20261229-3">
+  <link rel="preload" as="image" type="image/avif" imagesrcset="../assets/climb/img/flag-play-360.avif 360w, ../assets/climb/img/flag-play-720.avif 720w" imagesizes="(min-width:760px) clamp(222px,20vw,262px), min(50vw,190px)" fetchpriority="high">
+  <script src="../assets/climb.js?v=20261229-1" defer></script>
+
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="משחקי הסולם">
+    <meta property="og:locale" content="he_IL">
+    <meta property="og:locale:alternate" content="en_US">
+    <meta property="og:title" content="סולם הדגלים | מידע ותמיכה | משחקי הסולם">
+    <meta property="og:description" content="מזהים 194 דגלים ב־20 מסעות קצרים מסביב לעולם. חמשת המסעות הראשונים בחינם. כאן תמצאו עזרה ברכישה, בשחזור ובהתקדמות בין מכשירים.">
+    <meta property="og:url" content="https://asherun.github.io/ladder-apps-beta-site/flag/">
+    <meta property="og:image" content="https://asherun.github.io/ladder-apps-beta-site/assets/share-he.jpg">
+    <meta property="og:image:secure_url" content="https://asherun.github.io/ladder-apps-beta-site/assets/share-he.jpg">
+    <meta property="og:image:type" content="image/jpeg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="משחקי הסולם. לומדים, מתרגלים, מטפסים להצלחה. חתול ושועל מטפסים בסולם אל כוכב, ינשוף עף לידם, ולמטה מעודדים כלב, רובוט אפור, נינג׳ה והרובוט המבולבל.">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="סולם הדגלים | מידע ותמיכה | משחקי הסולם">
+    <meta name="twitter:description" content="מזהים 194 דגלים ב־20 מסעות קצרים מסביב לעולם. חמשת המסעות הראשונים בחינם. כאן תמצאו עזרה ברכישה, בשחזור ובהתקדמות בין מכשירים.">
+    <meta name="twitter:image" content="https://asherun.github.io/ladder-apps-beta-site/assets/share-he.jpg">
+    <meta name="twitter:image:alt" content="משחקי הסולם. לומדים, מתרגלים, מטפסים להצלחה. חתול ושועל מטפסים בסולם אל כוכב, ינשוף עף לידם, ולמטה מעודדים כלב, רובוט אפור, נינג׳ה והרובוט המבולבל.">
     <script src="../assets/language.js?v=20261120-2" data-locale-endpoint="https://ladder-beta-waitlist.ladder-learning-games.workers.dev/v1/site-language" defer></script>
     <script src="../assets/analytics.js?v=20261207-1" data-posthog-token="phc_uFeNkaUcaFAcniLTQLoZXQJmeBG5TacEwsB24JPDZRJG" defer></script>
 </head>
-<body>
-    <a class="skip-link" href="#main-content">דילוג לתוכן</a>
-    <header class="site-header"><div class="header-inner"><a class="brand" href="../" aria-label="משחקי הסולם, דף הבית"><img src="../assets/ladder-learning-logo-144.png" alt="" width="48" height="48"><span>משחקי הסולם</span></a><nav class="site-nav" aria-label="ניווט ראשי"><a href="../#games-title" aria-current="page">המשחקים</a><a href="../beta/">בדיקות בטא</a><a href="../terms/">תנאי שימוש</a><a href="../privacy/">פרטיות</a></nav><div class="header-actions"><a class="language-switch" data-language-switch href="../en/flag/" hreflang="en" lang="en" aria-label="Switch to English">EN</a></div></div></header>
-    <main id="main-content" class="page">
-        <section class="subpage-hero"><img class="app-icon" src="../assets/flag-ladder-384.jpg" alt="אייקון סולם הדגלים" width="112" height="112"><div><p class="section-kicker">מרכז תמיכה · Support</p><h1>סולם הדגלים</h1><p class="lead">עזרה ברכישה, שחזור תוכן, התקדמות בין מכשירים והישגי Game Center.</p><div class="download-panel"><ul class="app-card-meta" aria-label="פרטים"><li>iPhone</li><li>iPad</li><li>Apple TV</li><li class="is-free">5 מסעות ראשונים חינם</li></ul><div class="store-row"><a class="app-store-badge" href="https://apps.apple.com/il/app/%D7%A1%D7%95%D7%9C%D7%9D-%D7%94%D7%93%D7%92%D7%9C%D7%99%D7%9D/id6802382851" aria-label="סולם הדגלים: להורדה ב־App Store"><img src="../assets/app-store/download-he.svg" alt="" width="139" height="48"></a></div><p>רכישה חד־פעמית פותחת את כל המסעות. המחיר מוצג באפליקציה לפי חשבון ה־Apple שלכם.</p></div><div class="legal-actions"><a class="primary-action" href="mailto:support.laddergames@gmail.com?subject=Flag%20Ladder%20Support">פנייה לתמיכה</a><a class="secondary-action" href="../en/flag/" lang="en" dir="ltr">Support in English</a></div><p><a href="mailto:support.laddergames@gmail.com" dir="ltr">support.laddergames@gmail.com</a></p><p>תמיכה ב־iPhone, ב־iPad וב־Apple TV. אפשר לפנות בעברית או באנגלית, ללא הרשמה.</p></div></section>
-        <section class="policy-section" id="purchase"><h2>רכישה חד־פעמית ושחזור</h2><p>הרכישה החד־פעמית פותחת את כל המסעות. המחיר שמוצג בתוך האפליקציה מתקבל ישירות מ־App Store ומותאם לאזור של חשבון Apple.</p><p>לשחזור, התחברו לאותו חשבון Apple ששימש לרכישה, ודאו שיש חיבור לרשת ולחצו על ״שחזור רכישה״. אם לא קיימת רכישה בחשבון, תופיע הודעה מתאימה ולא יבוצע חיוב.</p></section>
-        <section class="policy-section"><h2>בדיקות דרך TestFlight</h2><p>בגרסת TestFlight עשוי להופיע מחיר מקומי כחלק מבדיקת התהליך, אך Apple מציגה אישור שמדובר ברכישת בדיקה ואינה מחייבת את אמצעי התשלום.</p></section>
-        <section class="policy-section"><h2>התקדמות בין מכשירים</h2><p>ודאו ש־iCloud פעיל ושכל המכשירים מחוברים לאותו חשבון Apple. הסנכרון עשוי להימשך זמן קצר לאחר פתיחת המשחק. השאירו את המשחק פתוח וחיבור הרשת פעיל לפני מעבר למכשיר אחר.</p></section>
-        <section class="policy-section"><h2>Game Center והישגים</h2><p>התחברו ל־Game Center בהגדרות המכשיר. הישגים מוענקים לפי התנאים שמוגדרים במשחק, והתקדמות עשויה להישלח לאחר החיבור אם הושגה קודם במצב לא מקוון.</p></section>
-        <section class="policy-section legal-section" aria-labelledby="flag-legal-title"><h2 id="flag-legal-title">תנאי שימוש ופרטיות</h2><p>השימוש בסולם הדגלים כפוף למסמכים החלים על כל משחקי הסולם.</p><div class="legal-actions"><a class="secondary-action" href="../terms/">תנאי שימוש</a><a class="secondary-action" href="../privacy/">מדיניות פרטיות</a></div></section>
-        <section class="support-panel" aria-labelledby="contact-title"><h2 id="contact-title">עדיין צריכים עזרה?</h2><p>שלחו את שם המשחק, דגם המכשיר, גרסת המערכת ותיאור קצר אל <a href="mailto:support.laddergames@gmail.com">support.laddergames@gmail.com</a>. אין לשלוח סיסמאות או פרטי תשלום.</p></section>
-    </main>
-    <footer class="site-footer"><div class="footer-inner"><div class="footer-brand"><img src="../assets/ladder-learning-logo-144.png" alt="" width="48" height="48"><div><strong>משחקי הסולם</strong><p>למידה שמרגישה כמו התקדמות.</p></div></div><nav class="footer-links" aria-label="קישורים בתחתית העמוד"><a href="../beta/">בדיקות בטא</a><a href="mailto:support.laddergames@gmail.com">יצירת קשר</a><a href="../terms/">תנאי שימוש</a><a href="../privacy/">מדיניות פרטיות</a><a data-language-switch href="../en/flag/" hreflang="en" lang="en">English</a></nav><p class="footer-legal">© 2026 Asher Baranes. כל הזכויות שמורות.</p></div></footer>
+<body class="game-page flag-page">
+<a class="skip" href="#main-content">דילוג לתוכן</a>
+<header>
+  <div class="wrap bar">
+    <a class="brand" href="../" aria-label="משחקי הסולם, דף הבית"><img src="../assets/logo/logo.svg" width="56" height="56" alt=""><span>משחקי הסולם</span></a>
+    <nav aria-label="ניווט ראשי">
+      <a href="../#games-title">המשחקים</a>
+      <a href="../#family-title">להורים</a>
+    </nav>
+    <a class="lang" data-language-switch href="../en/flag/" hreflang="en" lang="en" dir="ltr" aria-label="Switch to English"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9.6"/><ellipse cx="12" cy="12" rx="4.3" ry="9.6"/><path d="M2.4 12h19.2"/></svg><span>EN</span></a>
+  </div>
+</header>
+<main id="main-content">
+  <section class="download-panel" aria-labelledby="game-title">
+    <div class="wrap product">
+      <div class="product-main">
+        <div class="title-icon">
+          <picture class="app-icon">
+            <source type="image/avif" srcset="../assets/climb/flag-168.avif">
+            <img src="../assets/climb/flag-168.jpg" alt="" width="168" height="168" decoding="async">
+          </picture>
+          <h1 id="game-title">סולם הדגלים</h1>
+        </div>
+        <p class="game-line">מכירים 194 דגלים ב־20 מסעות מסביב לעולם.</p>
+        <ul class="platforms" dir="ltr"><li>iPhone</li><li>iPad</li><li>Apple TV</li></ul>
+        <p class="free-start">5 מסעות ראשונים חינם</p>
+        <p class="android">המשחק זמין לאייפון ולאייפד. יש כזה בבית? שולחים אליו את הקישור.</p>
+        <div class="first-download">
+          <div class="store"><a class="badge app-store-badge" href="https://apps.apple.com/il/app/%D7%A1%D7%95%D7%9C%D7%9D-%D7%94%D7%93%D7%92%D7%9C%D7%99%D7%9D/id6802382851" aria-label="סולם הדגלים, להורדה ב־App Store"><img src="../assets/app-store/download-he.svg" alt="הורדה ב־App Store" width="139" height="48"></a><button class="share" type="button"></button></div>
+          <img width="148" height="148" class="qr" loading="lazy" src="../assets/climb/qr/flag-he.svg" alt="קוד לסריקה באייפון להורדת סולם הדגלים">
+          <p class="scan-hint">סורקים באייפון להורדה</p>
+        </div>
+        <p class="purchase-note">רכישה חד־פעמית פותחת את כל המסעות. המחיר מוצג באפליקציה לפי חשבון ה־Apple שלכם.</p>
+        <a class="to-help" href="#support">עזרה ותמיכה</a>
+      </div>
+      <div class="product-photo" data-shot-slot="flag">
+        <picture>
+          <source type="image/avif" srcset="../assets/climb/img/flag-play-360.avif 360w, ../assets/climb/img/flag-play-720.avif 720w" sizes="(min-width:760px) clamp(222px,20vw,262px), min(50vw,190px)">
+          <img src="../assets/climb/img/flag-play-540.jpg" width="540" height="1173" alt="דגל ישראל מעל חתול בכובע טייסים. מתחת לסולם בוחרים שם של מדינה." fetchpriority="high">
+        </picture>
+        <img class="goal" fetchpriority="low" src="../assets/climb/star.svg" width="92" height="90" alt="">
+      </div>
+    </div>
+  </section>
+  <section class="wrap learning" id="learn" aria-labelledby="learn-title">
+    <h2 id="learn-title">מה לומדים</h2>
+    <ul role="list">
+      <li>שמים לב לצבעים ולסמלים שעל הדגל.</li>
+      <li>בוחרים לאיזו מדינה הוא שייך.</li>
+      <li>מתרגלים זיהוי דגלים ברמות קושי עולות.</li>
+    </ul>
+  </section>
+  <section id="support" class="game-help" aria-labelledby="help-title">
+    <div class="wrap help-layout">
+      <div class="help-intro">
+        <h2 id="help-title">עזרה ותמיכה</h2>
+        <a class="email" href="mailto:support.laddergames@gmail.com"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><rect x="2" y="4.5" width="20" height="15" rx="3"/><path d="m3 6 9 7 9-7"/></svg><bdi dir="ltr">support.laddergames@gmail.com</bdi></a>
+        <p>עזרה ברכישה, שחזור תוכן, התקדמות בין מכשירים והישגי Game Center.</p>
+        <p>תמיכה ב־iPhone, ב־iPad וב־Apple TV. אפשר לפנות בעברית או באנגלית, ללא הרשמה.</p>
+        <div class="legal-actions"><a class="button" href="mailto:support.laddergames@gmail.com?subject=Flag%20Ladder%20Support">פנייה לתמיכה</a><a class="switch-support" href="../en/flag/" lang="en" dir="ltr">Support in English</a></div>
+      </div>
+      <div class="help-topics">
+        <section class="policy-section" id="purchase">
+          <h3>רכישה חד־פעמית ושחזור</h3>
+          <p>הרכישה החד־פעמית פותחת את כל המסעות. המחיר שמוצג בתוך האפליקציה מתקבל ישירות מ־App Store ומותאם לאזור של חשבון Apple.</p>
+          <p>לשחזור, התחברו לאותו חשבון Apple ששימש לרכישה, ודאו שיש חיבור לרשת ולחצו על ״שחזור רכישה״. אם לא קיימת רכישה בחשבון, תופיע הודעה מתאימה ולא יבוצע חיוב.</p>
+        </section>
+        <section id="topic-2" class="policy-section">
+          <h3>בדיקות דרך TestFlight</h3>
+          <p>בגרסת TestFlight עשוי להופיע מחיר מקומי כחלק מבדיקת התהליך, אך Apple מציגה אישור שמדובר ברכישת בדיקה ואינה מחייבת את אמצעי התשלום.</p>
+        </section>
+        <section id="topic-3" class="policy-section">
+          <h3>התקדמות בין מכשירים</h3>
+          <p>ודאו ש־iCloud פעיל ושכל המכשירים מחוברים לאותו חשבון Apple. הסנכרון עשוי להימשך זמן קצר לאחר פתיחת המשחק. השאירו את המשחק פתוח וחיבור הרשת פעיל לפני מעבר למכשיר אחר.</p>
+        </section>
+        <section id="topic-4" class="policy-section">
+          <h3>Game Center והישגים</h3>
+          <p>התחברו ל־Game Center בהגדרות המכשיר. הישגים מוענקים לפי התנאים שמוגדרים במשחק, והתקדמות עשויה להישלח לאחר החיבור אם הושגה קודם במצב לא מקוון.</p>
+        </section>
+        <section class="policy-section legal-section" aria-labelledby="flag-legal-title">
+          <h3 id="flag-legal-title">תנאי שימוש ופרטיות</h3>
+          <p>השימוש בסולם הדגלים כפוף למסמכים החלים על כל משחקי הסולם.</p>
+          <div class="legal-actions"><a href="../terms/">תנאי שימוש</a><a href="../privacy/">מדיניות פרטיות</a></div>
+        </section>
+        <section class="support-panel" aria-labelledby="contact-title">
+          <h3 id="contact-title">עדיין צריכים עזרה?</h3>
+          <p>שלחו את שם המשחק, דגם המכשיר, גרסת המערכת ותיאור קצר אל <a dir="ltr" href="mailto:support.laddergames@gmail.com">support.laddergames@gmail.com</a>. אין לשלוח סיסמאות או פרטי תשלום.</p>
+        </section>
+      </div>
+    </div>
+  </section>
+</main>
+<footer>
+  <div class="wrap foot">
+    <a class="brand" href="../" aria-label="משחקי הסולם, דף הבית"><img src="../assets/logo/logo.svg" width="56" height="56" alt=""><span>משחקי הסולם</span></a>
+    <nav aria-label="מידע ותמיכה">
+      <a href="mailto:support.laddergames@gmail.com">יצירת קשר</a>
+      <a href="../privacy/">מדיניות פרטיות</a>
+      <a href="../terms/">תנאי שימוש</a>
+      <a href="../beta/">בדיקות בטא</a>
+    </nav>
+    <small dir="ltr">© 2026 Asher Baranes</small>
+  </div>
+</footer>
+<dialog id="copy" aria-label="העתקת קישור">
+  <form method="dialog"><button aria-label="סגירה"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5l14 14M19 5 5 19"/></svg></button></form>
+  <label>קישור להעתקה<input type="text" dir="ltr" readonly></label>
+</dialog>
+<div class="notice" role="status"></div>
 </body>
 </html>

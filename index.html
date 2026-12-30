@@ -1,211 +1,383 @@
 <!doctype html>
 <html lang="he" dir="rtl">
 <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="חמישה משחקי למידה בעברית לילדים: דגלים, חשבון, אנגלית, הרובוט המבולבל וסולם החידות. בוחרים משחק, מורידים מה־App Store ומתחילים בחינם.">
-    <title>משחקי הסולם | ללמוד, לשחק ולטפס</title>
-    <link rel="canonical" href="https://asherun.github.io/ladder-apps-beta-site/">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#fefefe">
+  <title>משחקי הסולם | משחקי למידה בעברית לילדים</title>
+  <link rel="canonical" href="https://asherun.github.io/ladder-apps-beta-site/">
+  <meta name="description" content="לומדים, מתרגלים, מטפסים להצלחה. משחקי למידה בעברית לילדים, בקצב שלהם. מתחילים בחינם, בלי הרשמה ובלי פרסומות.">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/logo/favicon-32.png">
+  <link rel="icon" type="image/png" sizes="48x48" href="assets/logo/favicon-48.png">
+  <link rel="icon" type="image/svg+xml" sizes="any" href="assets/logo/logo-small.svg">
+  <link rel="apple-touch-icon" href="assets/logo/apple-touch-icon.png">
+  <link rel="preload" as="font" type="font/woff2" href="assets/fonts/rubik-hebrew.woff2" crossorigin>
+  <link rel="stylesheet" href="assets/climb.css?v=20261229-3">
+  <link rel="stylesheet" href="assets/scene.css?v=20261229-3">
+  <link rel="preload" as="image" type="image/avif" media="(max-width:759px)" href="assets/climb/paper.avif" fetchpriority="high">
+  <link rel="preload" as="image" type="image/avif" media="(min-width:760px)" href="assets/climb/wood.avif" fetchpriority="high">
+  <script src="assets/climb.js?v=20261229-1" defer></script>
+  <script src="assets/scene.js?v=20261229-3" defer></script>
+  <noscript><style>.plant{display:none}</style></noscript>
+
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="משחקי הסולם">
     <meta property="og:locale" content="he_IL">
     <meta property="og:locale:alternate" content="en_US">
-    <meta property="og:title" content="משחקי הסולם | ללמוד, לשחק ולטפס">
-    <meta property="og:description" content="חמישה משחקי למידה בעברית לילדים: דגלים, חשבון, אנגלית, מדע וחידות. ב־iPhone, ב־iPad וב־Apple TV. מתחילים בחינם ב־App Store.">
+    <meta property="og:title" content="משחקי הסולם | משחקי למידה בעברית לילדים">
+    <meta property="og:description" content="לומדים, מתרגלים, מטפסים להצלחה. משחקי למידה בעברית לילדים, בקצב שלהם. מתחילים בחינם, בלי הרשמה ובלי פרסומות.">
     <meta property="og:url" content="https://asherun.github.io/ladder-apps-beta-site/">
-    <meta property="og:image" content="https://asherun.github.io/ladder-apps-beta-site/assets/beta-family-hero.jpg">
-    <meta property="og:image:secure_url" content="https://asherun.github.io/ladder-apps-beta-site/assets/beta-family-hero.jpg">
+    <meta property="og:image" content="https://asherun.github.io/ladder-apps-beta-site/assets/share-he.jpg">
+    <meta property="og:image:secure_url" content="https://asherun.github.io/ladder-apps-beta-site/assets/share-he.jpg">
     <meta property="og:image:type" content="image/jpeg">
-    <meta property="og:image:width" content="1800">
-    <meta property="og:image:height" content="900">
-    <meta property="og:image:alt" content="שלושת משחקי הסולם: דגלים, חשבון ואנגלית">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="משחקי הסולם. לומדים, מתרגלים, מטפסים להצלחה. חתול ושועל מטפסים בסולם אל כוכב, ינשוף עף לידם, ולמטה מעודדים כלב, רובוט אפור, נינג׳ה והרובוט המבולבל.">
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="משחקי הסולם | ללמוד, לשחק ולטפס">
-    <meta name="twitter:description" content="חמישה משחקי למידה בעברית לילדים: דגלים, חשבון, אנגלית, מדע וחידות. ב־iPhone, ב־iPad וב־Apple TV. מתחילים בחינם ב־App Store.">
-    <meta name="twitter:image" content="https://asherun.github.io/ladder-apps-beta-site/assets/beta-family-hero.jpg">
-    <meta name="twitter:image:alt" content="שלושת משחקי הסולם: דגלים, חשבון ואנגלית">
-    <link rel="icon" href="assets/ladder-learning-logo-144.png">
-    <link rel="stylesheet" href="assets/styles.css?v=20261022-1">
-    <link rel="stylesheet" href="assets/carousel.css?v=20261120-1">
-    <script src="assets/site.js?v=20261022-1" defer></script>
-    <script src="assets/carousel.js" defer></script>
+    <meta name="twitter:title" content="משחקי הסולם | משחקי למידה בעברית לילדים">
+    <meta name="twitter:description" content="לומדים, מתרגלים, מטפסים להצלחה. משחקי למידה בעברית לילדים, בקצב שלהם. מתחילים בחינם, בלי הרשמה ובלי פרסומות.">
+    <meta name="twitter:image" content="https://asherun.github.io/ladder-apps-beta-site/assets/share-he.jpg">
+    <meta name="twitter:image:alt" content="משחקי הסולם. לומדים, מתרגלים, מטפסים להצלחה. חתול ושועל מטפסים בסולם אל כוכב, ינשוף עף לידם, ולמטה מעודדים כלב, רובוט אפור, נינג׳ה והרובוט המבולבל.">
     <script src="assets/language.js?v=20261120-2" data-locale-endpoint="https://ladder-beta-waitlist.ladder-learning-games.workers.dev/v1/site-language" defer></script>
     <script src="assets/analytics.js?v=20261207-1" data-posthog-token="phc_uFeNkaUcaFAcniLTQLoZXQJmeBG5TacEwsB24JPDZRJG" defer></script>
 </head>
-<body class="home-page">
-    <a class="skip-link" href="#main-content">דילוג לתוכן</a>
-    <header class="site-header">
-        <div class="header-inner">
-            <a class="brand" href="./" aria-label="משחקי הסולם, דף הבית">
-                <img src="assets/ladder-learning-logo-144.png" alt="" width="48" height="48">
-                <span>משחקי הסולם</span>
+<body class="home">
+<a class="skip" href="#main-content">דילוג לתוכן</a>
+<header>
+  <div class="wrap bar">
+    <a class="brand" href="./" aria-label="משחקי הסולם, דף הבית"><img src="assets/logo/logo.svg" width="56" height="56" alt=""><span>משחקי הסולם</span></a>
+    <nav aria-label="ניווט ראשי">
+      <a href="#games-title">המשחקים</a>
+      <a href="#family-title">להורים</a>
+    </nav>
+    <a class="lang" data-language-switch href="en/" hreflang="en" lang="en" dir="ltr" aria-label="Switch to English"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9.6"/><ellipse cx="12" cy="12" rx="4.3" ry="9.6"/><path d="M2.4 12h19.2"/></svg><span>EN</span></a>
+  </div>
+</header>
+<main id="main-content">
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="scene">
+      <picture>
+        <source media="(min-width:760px)" type="image/avif" srcset="assets/climb/wood.avif">
+        <source media="(min-width:760px)" srcset="assets/climb/wood.jpg">
+        <source type="image/avif" srcset="assets/climb/paper.avif">
+        <img decoding="async" width="780" height="1170" src="assets/climb/paper.jpg" fetchpriority="high" alt="חתול ושועל מטפסים בסולם אל כוכב, ינשוף עף לידם, ולמטה מעודדים כלב, רובוט אפור, נינג׳ה והרובוט המבולבל.">
+      </picture>
+    </div>
+    <div class="intro">
+      <p class="kicker"><svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M2 5c4-1.4 7-1 10 1 3-2 6-2.4 10-1v14c-4-1.4-7-1-10 1-3-2-6-2.4-10-1Zm10 1v14"/><path d="M18 4v7l-1.5-1L15 11V4" fill="#E1A240" stroke="none"/></svg>משחקי למידה בעברית לילדים</p>
+      <h1 id="hero-title">לומדים, מתרגלים,<br>מטפסים <span>להצלחה<svg aria-hidden="true" viewBox="0 0 235 22" preserveAspectRatio="none"><path d="M5 17Q105 -4 230 13" fill="none" stroke="#E1A240" stroke-width="8" stroke-linecap="round"/></svg></span></h1>
+      <p class="lead">טועים? מגלים למה, מנסים שוב ועולים עוד שלב.</p>
+    </div>
+    <div class="quick" id="quick">
+      <div class="start">
+        <p class="quick-title">לוחצים על משחק ומורידים מ־App Store</p>
+        <p class="free-line">מתחילים בחינם, בלי הרשמה</p>
+        <p class="android">יש כזה בבית? לוחצים על משחק ושולחים אליו את הקישור.</p>
+      </div>
+      <div class="picks" role="group" aria-label="קישורים למשחקים"><a class="app-store-badge" href="https://apps.apple.com/il/app/id6802382851" aria-label="סולם הדגלים, להורדה ב־App Store"><picture class="app-icon"><source type="image/avif" srcset="assets/climb/flag-168.avif"><img src="assets/climb/flag-168.jpg" alt="" width="168" height="168" fetchpriority="low"></picture><span>סולם הדגלים</span></a>
+        <a class="app-store-badge" href="https://apps.apple.com/il/app/id6806677285" aria-label="סולם החשבון, להורדה ב־App Store"><picture class="app-icon"><source type="image/avif" srcset="assets/climb/math-168.avif"><img src="assets/climb/math-168.jpg" alt="" width="168" height="168" fetchpriority="low"></picture><span>סולם החשבון</span></a>
+        <a class="app-store-badge" href="https://apps.apple.com/il/app/id6807340912" aria-label="סולם האנגלית, להורדה ב־App Store"><picture class="app-icon"><source type="image/avif" srcset="assets/climb/english-168.avif"><img src="assets/climb/english-168.jpg" alt="" width="168" height="168" fetchpriority="low"></picture><span>סולם האנגלית</span></a>
+        <a class="app-store-badge" href="https://apps.apple.com/il/app/id6835017597" aria-label="סולם החידות, להורדה ב־App Store"><picture class="app-icon"><source type="image/avif" srcset="assets/climb/riddle-168.avif"><img src="assets/climb/riddle-168.jpg" alt="" width="168" height="168" fetchpriority="low"></picture><span>סולם החידות</span></a>
+        <a class="app-store-badge" href="https://apps.apple.com/il/app/id6813171077" aria-label="הרובוט המבולבל, להורדה ב־App Store"><picture class="app-icon"><source type="image/avif" srcset="assets/climb/robot-168.avif"><img src="assets/climb/robot-168.jpg" alt="" width="168" height="168" fetchpriority="low"></picture><span>הרובוט המבולבל</span></a></div>
+      <div class="scan"><img class="qr" width="148" height="148" loading="lazy" src="assets/climb/qr/family-he.svg" alt="קוד לסריקה באייפון שפותח את דף ההורדה של כל המשחקים"><small>סורקים באייפון ובוחרים משחק</small></div>
+      <button type="button" class="next" aria-label="הצגת משחקים נוספים">
+        <svg width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m13 4-6 6 6 6"/></svg>
+      </button>
+    </div>
+  </section>
+  <section class="way" id="way" aria-labelledby="way-title">
+    <div class="wrap"><div class="section-head">
+        <h2 id="way-title">הדרך למעלה</h2>
+        <p>כל ילד וילדה בקצב שלהם.</p>
+      </div></div>
+    <!-- The scene: assets/scene.css and scene.js. Scrolling moves the cat up; each step below hangs a board on the ladder. -->
+    <div class="ascent"><div class="stage">
+      <div class="sky" aria-hidden="true"><i class="sun"></i><div class="cloud c1"><svg viewBox="0 0 120 56" fill="currentColor"><path d="M22 54a20 20 0 0 1-2-40A30 30 0 0 1 76 12a21 21 0 0 1 24 12 16 16 0 0 1-2 30Z"/></svg></div><div class="cloud c2"><svg viewBox="0 0 120 56" fill="currentColor"><path d="M22 54a20 20 0 0 1-2-40A30 30 0 0 1 76 12a21 21 0 0 1 24 12 16 16 0 0 1-2 30Z"/></svg></div><div class="cloud c3"><svg viewBox="0 0 120 56" fill="currentColor"><path d="M22 54a20 20 0 0 1-2-40A30 30 0 0 1 76 12a21 21 0 0 1 24 12 16 16 0 0 1-2 30Z"/></svg></div><div class="cloud c4"><svg viewBox="0 0 120 56" fill="currentColor"><path d="M22 54a20 20 0 0 1-2-40A30 30 0 0 1 76 12a21 21 0 0 1 24 12 16 16 0 0 1-2 30Z"/></svg></div>
+<div class="land"><svg viewBox="0 0 1000 300" preserveAspectRatio="none"><path fill="#cfe6cf" d="M0 90Q240 10 520 84T1000 60V300H0Z"/><path fill="#a9d3a6" d="M0 170Q300 96 620 160T1000 140V300H0Z"/></svg>
+<svg class="tree" viewBox="0 0 90 120"><path fill="#a5672f" d="M39 66h13v54H39z"/><circle cx="45" cy="34" r="30" fill="#5f9f74"/><circle cx="24" cy="54" r="22" fill="#6fae82"/><circle cx="68" cy="54" r="21" fill="#6fae82"/></svg>
+<svg class="house" viewBox="0 0 96 96"><path fill="#fdf3df" d="M12 42h72v54H12z"/><path fill="#E1A240" d="M48 2 94 46H2Z"/><rect x="40" y="62" width="18" height="34" rx="4" fill="#32746D"/></svg></div></div>
+      <div class="pole" aria-hidden="true"><div class="ladder"></div>
+        <svg class="cat" viewBox="-50 0 610 780" aria-hidden="true"><defs>
+<radialGradient id="w" cx=".45" cy=".35"><stop offset=".6" stop-color="#fff"/><stop offset="1" stop-color="#d9e2e6"/></radialGradient>
+<radialGradient id="i" cx=".5" cy=".75"><stop offset="0" stop-color="#6fbf3a"/><stop offset=".65" stop-color="#2f7d20"/><stop offset="1" stop-color="#174d12"/></radialGradient>
+<clipPath id="k"><rect x="134" y="423" width="214" height="36" rx="13"/><circle cx="241" cy="474" r="20"/></clipPath></defs>
+<g class="tail"><image data-href="assets/climb/scene/cat-tail.webp" x="283" y="338" width="212" height="277" /></g>
+<g class="leg-l"><image data-href="assets/climb/scene/cat-leg.webp" x="110" y="556" width="86" height="178" /></g><g class="leg-r"><g transform="translate(482 0) scale(-1 1)"><image data-href="assets/climb/scene/cat-leg.webp" x="110" y="556" width="86" height="178" /></g></g>
+<image data-href="assets/climb/scene/cat-body.webp" x="121" y="357" width="240" height="285" />
+<g clip-path="url(#k)"><image data-href="assets/climb/scene/cat-collar.webp" x="132.6" y="418.3" width="216.8" height="76.7" /></g>
+<g class="head"><g class="ear"><image data-href="assets/climb/scene/cat-ear.webp" x="72" y="33" width="152" height="194" /></g><g transform="translate(482 0) scale(-1 1)"><image data-href="assets/climb/scene/cat-ear.webp" x="72" y="33" width="152" height="194" /></g>
+<image data-href="assets/climb/scene/cat-head.webp" x="35" y="130" width="412" height="297" />
+<g class="lids"><g><circle cx="179" cy="275" r="42" fill="url(#w)"/><g class="iris"><circle cx="179" cy="275" r="32" fill="url(#i)"/><circle cx="179" cy="276" r="19" fill="#111"/><circle cx="168" cy="263" r="12" fill="#fff"/><circle cx="191" cy="289" r="5" fill="#fff"/></g></g><g><circle cx="311" cy="275" r="42" fill="url(#w)"/><g class="iris"><circle cx="311" cy="275" r="32" fill="url(#i)"/><circle cx="311" cy="276" r="19" fill="#111"/><circle cx="300" cy="263" r="12" fill="#fff"/><circle cx="323" cy="289" r="5" fill="#fff"/></g></g></g>
+<path class="happy" d="M145 285q34-46 68 0M277 285q34-46 68 0" fill="none" stroke="#5a2a0c" stroke-width="9" stroke-linecap="round"/>
+<path d="M210 366q16 20 35 2q19 18 35-2" fill="none" stroke="#6b3412" stroke-width="5.5" stroke-linecap="round"/></g>
+<g class="arm-l"><image data-href="assets/climb/scene/cat-arm.webp" x="110" y="426" width="60" height="165" /></g><g class="arm-r"><g transform="translate(482 0) scale(-1 1)"><image data-href="assets/climb/scene/cat-arm.webp" x="110" y="426" width="60" height="165" /></g></g></svg></div>
+      <ol class="steps" role="list">
+          <li id="step-1" tabindex="-1">
+            <div class="step-text">
+              <h3>מסתקרנים</h3>
+              <p>אילו דגלים כבר מכירים, ואילו נגלה היום?</p>
+              <small>מתוך סולם הדגלים</small>
+            </div>
+            <a class="shot" aria-label="הגדלת המסך מתוך סולם הדגלים" data-large="assets/climb/img/flag-map-720.avif" href="assets/climb/img/flag-map-540.jpg">
+              <picture><source type="image/avif" srcset="assets/climb/img/flag-map-360.avif"><img src="assets/climb/img/flag-map-540.jpg" width="540" height="1173" alt="מפת הדגלים, המסע הראשון באזור ״דגלים מוכרים״ פתוח למשחק" style="object-position:50% 48%" loading="lazy" decoding="async"></picture>
+              <span><svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6M10 7v6M7 10h6"/></svg></span>
             </a>
-            <nav class="site-nav" aria-label="ניווט ראשי">
-                <a href="#games-title" aria-current="page">המשחקים</a>
-                <a href="beta/">בדיקות בטא</a>
-                <a href="terms/">תנאי שימוש</a>
-                <a href="privacy/">פרטיות</a>
-            </nav>
-            <div class="header-actions">
-                <a class="language-switch" data-language-switch href="en/" hreflang="en" lang="en" aria-label="Switch to English">EN</a>
+          </li>
+          <li id="step-2" tabindex="-1">
+            <div class="step-text">
+              <h3>לומדים</h3>
+              <p>שומעים את המילה <bdi lang="en">dog</bdi> ובוחרים את הפירוש שלה בעברית.</p>
+              <small>מתוך סולם האנגלית</small>
             </div>
+            <a class="shot" aria-label="הגדלת המסך מתוך סולם האנגלית" data-large="assets/climb/img/english-play-720.avif" href="assets/climb/img/english-play-540.jpg">
+              <picture><source type="image/avif" srcset="assets/climb/img/english-play-360.avif"><img src="assets/climb/img/english-play-540.jpg" width="540" height="1173" alt="חתול על הסולם, מעליו המילה dog וכפתור להשמעה ולמטה ארבע תשובות" style="object-position:50% 86%" loading="lazy" decoding="async"></picture>
+              <span><svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6M10 7v6M7 10h6"/></svg></span>
+            </a>
+          </li>
+          <li id="step-3" tabindex="-1">
+            <div class="step-text">
+              <h3>מתרגלים</h3>
+              <p>כמה חסר לתשע כדי להגיע לעשר? אפשר להיעזר ברמז.</p>
+              <small>מתוך סולם החשבון</small>
+            </div>
+            <a class="shot" aria-label="הגדלת המסך מתוך סולם החשבון" data-large="assets/climb/img/math-boss-720.avif" href="assets/climb/img/math-boss-540.jpg">
+              <picture><source type="image/avif" srcset="assets/climb/img/math-boss-360.avif"><img src="assets/climb/img/math-boss-540.jpg" width="540" height="1173" alt="מפלצת המספרים מציעה לנסות שוב. מתחת לתרגיל יש כפתור רמז" style="object-position:50% 64%" loading="lazy" decoding="async"></picture>
+              <span><svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6M10 7v6M7 10h6"/></svg></span>
+            </a>
+          </li>
+          <li id="step-4" tabindex="-1">
+            <div class="step-text">
+              <h3>טועים ומנסים שוב</h3>
+              <p>בחרנו משושה לבן? קוראים או שומעים למה דווקא המשושה המנוקד מתאים.</p>
+              <small>מתוך סולם החידות</small>
+            </div>
+            <a class="shot" aria-label="הגדלת המסך מתוך סולם החידות" data-large="assets/climb/img/riddle-explain-720.avif" href="assets/climb/img/riddle-explain-540.jpg">
+              <picture><source type="image/avif" srcset="assets/climb/img/riddle-explain-360.avif"><img src="assets/climb/img/riddle-explain-540.jpg" width="540" height="1174" alt="הסבר אחרי בחירה במשושה לבן. בכל טור הצורות באותו צבע, ולכן בטור המנוקד חסר משושה מנוקד" style="object-position:50% 95%" loading="lazy" decoding="async"></picture>
+              <span><svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6M10 7v6M7 10h6"/></svg></span>
+            </a>
+          </li>
+          <li id="step-5" tabindex="-1">
+            <div class="step-text">
+              <h3>מצליחים</h3>
+              <p>אחרי כל התרגול, כמה כיף לראות את המילים ״שלב 1 עבר בהצלחה!״</p>
+              <small>מתוך סולם החשבון</small>
+            </div>
+            <a class="shot" aria-label="הגדלת המסך מתוך סולם החשבון" data-large="assets/climb/img/math-done-720.avif" href="assets/climb/img/math-done-540.jpg">
+              <picture><source type="image/avif" srcset="assets/climb/img/math-done-360.avif"><img src="assets/climb/img/math-done-540.jpg" width="540" height="818" alt="מסך סיום בסולם החשבון: שלב 1 עבר בהצלחה, והחתול חובש כובע של פרופסור" loading="lazy" decoding="async"></picture>
+              <span><svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6M10 7v6M7 10h6"/></svg></span>
+            </a>
+          </li>
+        </ol>
+    </div></div>
+  </section>
+  <section class="catalog wrap" id="games" aria-labelledby="games-title">
+    <div class="section-head">
+      <h2 id="games-title">המשחקים שלנו</h2>
+      <p>אפשר לנסות שאלה מהמשחק לפני שמורידים.</p>
+    </div>
+    <!-- The builder uses these cards for the quick links and the family page. -->
+    <div class="games">
+      <article class="game" id="slide-flag" aria-labelledby="slide-title-flag">
+        <a class="app-store-badge" href="https://apps.apple.com/il/app/id6802382851" aria-label="סולם הדגלים, להורדה ב־App Store" tabindex="-1" aria-hidden="true"><picture class="app-icon"><source type="image/avif" srcset="assets/climb/flag-168.avif"><img src="assets/climb/flag-168.jpg" alt="" width="168" height="168" loading="lazy"></picture></a>
+        <div class="about">
+          <h3 id="slide-title-flag"><a href="flag/">סולם הדגלים</a></h3>
+          <p>לומדים לזהות 194 דגלים ב־20 מסעות מסביב לעולם.</p>
+          <strong>5 המסעות הראשונים בחינם</strong>
         </div>
-    </header>
-
-    <main id="main-content">
-        <section id="games-title" class="game-carousel" data-carousel data-game="flag" role="region" aria-roledescription="קרוסלה" aria-labelledby="hero-title">
-            <h1 id="hero-title" class="carousel-title">משחקי הסולם</h1>
-            <div class="carousel-backdrops" aria-hidden="true">
-                <div class="carousel-backdrop" data-background="flag"></div>
-                <div class="carousel-backdrop" data-background="math"></div>
-                <div class="carousel-backdrop" data-background="english"></div>
-                <div class="carousel-backdrop" data-background="robot"></div>
-                <div class="carousel-backdrop" data-background="riddle"></div>
+        <div class="store"><a class="badge app-store-badge" href="https://apps.apple.com/il/app/id6802382851" aria-label="סולם הדגלים, להורדה ב־App Store"><img src="assets/app-store/download-he.svg" width="139" height="48" alt="הורדה ב־App Store"></a><button class="share" type="button"></button></div>
+        <img width="148" height="148" class="qr" loading="lazy" src="assets/climb/qr/flag-he.svg" alt="קוד לסריקה באייפון להורדת סולם הדגלים">
+        <details class="peek">
+          <summary aria-label="הצצה למשחק סולם הדגלים">הצצה <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></summary>
+          <div class="quiz">
+            <div class="sample">
+              <picture>
+                <source type="image/avif" srcset="assets/climb/img/flag-360.avif 360w, assets/climb/img/flag-600.avif 600w" sizes="(min-width:760px) 260px, 78vw">
+                <img width="480" height="576" src="assets/climb/img/flag-480.jpg" alt="דגל לבן עם שני פסים כחולים ומגן דוד כחול במרכז" loading="lazy">
+              </picture>
             </div>
-            <div class="carousel-heading"><a href="#family-title">מנוי אחד לכל המשחקים</a></div>
-            <div class="carousel-stage">
-                <article class="carousel-slide" id="slide-flag" data-slide="flag" data-title="סולם הדגלים" role="group" aria-roledescription="שקופית" aria-labelledby="slide-title-flag">
-                    <div class="carousel-copy">
-                        <p class="section-kicker">משחקי למידה בעברית · מתחילים בחינם</p>
-                        <h2 id="slide-title-flag">סולם הדגלים</h2>
-                        <p class="carousel-lead">מזהים את הדגל? כל תשובה נכונה היא עוד צעד במסע מסביב לעולם.</p>
-                        <div class="carousel-actions">
-                            <a class="app-store-badge" href="https://apps.apple.com/il/app/id6802382851" aria-label="סולם הדגלים: להורדה ב־App Store"><img src="assets/app-store/download-he.svg" alt="" width="139" height="48"></a>
-                            <a class="text-action" href="flag/">עוד על המשחק</a>
-                        </div>
-                        <p class="carousel-proof">194 דגלים · 5 מסעות ראשונים בחינם</p>
-                        <p class="carousel-platform" dir="ltr">iPhone · iPad · Apple TV</p>
-                    </div>
-                    <figure class="carousel-media">
-                        <img class="carousel-peek" src="assets/flag-gameplay-2.jpg" alt="" aria-hidden="true" width="736" height="1600" loading="lazy" decoding="async" draggable="false">
-                        <img class="carousel-shot" src="assets/flag-gameplay.jpg" alt="שאלת זיהוי דגל ישראל בסולם הדגלים" width="736" height="1600" fetchpriority="high" decoding="async" draggable="false">
-                    </figure>
-                </article>
-                <article class="carousel-slide" id="slide-math" data-slide="math" data-title="סולם החשבון" role="group" aria-roledescription="שקופית" aria-labelledby="slide-title-math" hidden>
-                    <div class="carousel-copy">
-                        <p class="section-kicker">משחקי למידה בעברית · מתחילים בחינם</p>
-                        <h2 id="slide-title-math">סולם החשבון</h2>
-                        <p class="carousel-lead">כמה זה 5 ועוד 9? חושבים, בוחרים ומטפסים עוד שלב בסולם.</p>
-                        <div class="carousel-actions">
-                            <a class="app-store-badge" href="https://apps.apple.com/il/app/id6806677285" aria-label="סולם החשבון: להורדה ב־App Store"><img src="assets/app-store/download-he.svg" alt="" width="139" height="48"></a>
-                            <a class="text-action" href="math/">עוד על המשחק</a>
-                        </div>
-                        <p class="carousel-proof">50 שלבים · 5 שלבים ראשונים בחינם</p>
-                        <p class="carousel-platform" dir="ltr">iPhone · iPad · Apple TV</p>
-                    </div>
-                    <figure class="carousel-media">
-                        <img class="carousel-peek" src="assets/math-gameplay-2.jpg" alt="" aria-hidden="true" width="736" height="1600" loading="lazy" decoding="async" draggable="false">
-                        <img class="carousel-shot" src="assets/math-gameplay.jpg" alt="תרגיל חיבור 5 ועוד 9 בסולם החשבון" width="736" height="1600" loading="lazy" decoding="async" draggable="false">
-                    </figure>
-                </article>
-                <article class="carousel-slide" id="slide-english" data-slide="english" data-title="סולם האנגלית" role="group" aria-roledescription="שקופית" aria-labelledby="slide-title-english" hidden>
-                    <div class="carousel-copy">
-                        <p class="section-kicker">משחקי למידה בעברית · מתחילים בחינם</p>
-                        <h2 id="slide-title-english">סולם האנגלית</h2>
-                        <p class="carousel-lead">מה זה milk? מגלים מילה חדשה, בוחרים תשובה וממשיכים לטפס.</p>
-                        <div class="carousel-actions">
-                            <a class="app-store-badge" href="https://apps.apple.com/il/app/id6807340912" aria-label="סולם האנגלית: להורדה ב־App Store"><img src="assets/app-store/download-he.svg" alt="" width="139" height="48"></a>
-                            <a class="text-action" href="english/">עוד על המשחק</a>
-                        </div>
-                        <p class="carousel-proof">50 נושאים · 5 נושאים ראשונים בחינם</p>
-                        <p class="carousel-platform" dir="ltr">iPhone · iPad · Apple TV</p>
-                    </div>
-                    <figure class="carousel-media">
-                        <img class="carousel-peek" src="assets/english-gameplay-2.jpg" alt="" aria-hidden="true" width="736" height="1600" loading="lazy" decoding="async" draggable="false">
-                        <img class="carousel-shot" src="assets/english-gameplay.jpg" alt="תרגול המילה milk בסולם האנגלית" width="736" height="1600" loading="lazy" decoding="async" draggable="false">
-                    </figure>
-                </article>
-                <article class="carousel-slide" id="slide-robot" data-slide="robot" data-title="הרובוט המבולבל" role="group" aria-roledescription="שקופית" aria-labelledby="slide-title-robot" hidden>
-                    <div class="carousel-copy">
-                        <p class="section-kicker">משחקי למידה בעברית · מתחילים בחינם</p>
-                        <h2 id="slide-title-robot">הרובוט המבולבל</h2>
-                        <p class="carousel-lead">השמש היא כוכב. נכון או לא נכון? עוזרים לרובוט לגלות את התשובה.</p>
-                        <div class="carousel-actions">
-                            <a class="app-store-badge" href="https://apps.apple.com/il/app/id6813171077" aria-label="הרובוט המבולבל: להורדה ב־App Store"><img src="assets/app-store/download-he.svg" alt="" width="139" height="48"></a>
-                            <a class="text-action" href="robot/">עוד על המשחק</a>
-                        </div>
-                        <p class="carousel-proof">12 עולמות · 2 עולמות ראשונים בחינם</p>
-                        <p class="carousel-platform" dir="ltr">iPhone · iPad · Apple TV</p>
-                    </div>
-                    <figure class="carousel-media">
-                        <img class="carousel-peek" src="assets/robot-gameplay-2.jpg" alt="" aria-hidden="true" width="736" height="1600" loading="lazy" decoding="async" draggable="false">
-                        <img class="carousel-shot" src="assets/robot-gameplay.jpg" alt="הרובוט במפעל עם השאלה השמש היא כוכב" width="736" height="1600" loading="lazy" decoding="async" draggable="false">
-                    </figure>
-                </article>
-                <article class="carousel-slide" id="slide-riddle" data-slide="riddle" data-title="סולם החידות" role="group" aria-roledescription="שקופית" aria-labelledby="slide-title-riddle" hidden>
-                    <div class="carousel-copy">
-                        <p class="section-kicker">משחקי למידה בעברית · מתחילים בחינם</p>
-                        <h2 id="slide-title-riddle">סולם החידות</h2>
-                        <p class="carousel-lead">חידות חשיבה לגילאי 7–8. מגלים את התשובה ושומעים הסבר מוקלט, גם בלי אינטרנט.</p>
-                        <div class="carousel-actions">
-                            <a class="app-store-badge" href="https://apps.apple.com/il/app/id6835017597" aria-label="סולם החידות: להורדה ב־App Store"><img src="assets/app-store/download-he.svg" alt="" width="139" height="48"></a>
-                            <a class="text-action" href="riddle/">עוד על המשחק</a>
-                        </div>
-                        <ul class="app-card-meta"><li>iPhone</li><li>iPad</li><li>Apple TV</li><li class="is-free">מתחילים בחינם</li></ul>
-                    </div>
-                    <figure class="carousel-media"><img class="carousel-shot carousel-app-icon" src="assets/riddle-ladder-384.jpg" alt="סולם החידות" width="384" height="384" loading="lazy" decoding="async" draggable="false"></figure>
-                </article>
+            <div class="solve">
+              <h4>לאיזו מדינה שייך הדגל?</h4>
+              <div class="choices" role="group" aria-label="בחירת תשובה">
+                <button type="button" aria-pressed="false" data-right>ישראל</button>
+                <button type="button" aria-pressed="false">יוון</button>
+                <button type="button" aria-pressed="false">בריטניה</button>
+                <button type="button" aria-pressed="false">ארצות הברית</button>
+              </div>
+              <p class="feedback" role="status" data-hint="מסתכלים על הסמל שבין הפסים."></p>
+              <details class="solution"><summary>לתשובה ולהסבר</summary><p>זה דגל ישראל. במרכזו מגן דוד כחול.</p></details>
+              <a class="more" href="flag/">עוד על סולם הדגלים <svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12H4l6-6m-6 6 6 6"/></svg></a>
             </div>
-            <div class="carousel-controls" data-carousel-controls hidden>
-                <button type="button" class="carousel-arrow" data-step="-1" aria-label="המשחק הקודם" title="המשחק הקודם"><img src="assets/carousel-chevron-left.svg" alt="" width="22" height="22"></button>
-                <div class="carousel-dock" role="group" aria-label="בחירת משחק">
-                    <button type="button" data-select="flag" aria-label="סולם הדגלים" aria-pressed="true" aria-controls="slide-flag"><img src="assets/flag-ladder-144.jpg" alt="" width="48" height="48" draggable="false"><span>דגלים</span></button>
-                    <button type="button" data-select="math" aria-label="סולם החשבון" aria-pressed="false" aria-controls="slide-math"><img src="assets/math-ladder-144.jpg" alt="" width="48" height="48" draggable="false"><span>חשבון</span></button>
-                    <button type="button" data-select="english" aria-label="סולם האנגלית" aria-pressed="false" aria-controls="slide-english"><img src="assets/english-ladder-144.jpg" alt="" width="48" height="48" draggable="false"><span>אנגלית</span></button>
-                    <button type="button" data-select="robot" aria-label="הרובוט המבולבל" aria-pressed="false" aria-controls="slide-robot"><img src="assets/confused-robot-144.jpg" alt="" width="48" height="48" draggable="false"><span>הרובוט</span></button>
-                    <button type="button" data-select="riddle" aria-label="סולם החידות" aria-pressed="false" aria-controls="slide-riddle"><img src="assets/riddle-ladder-144.jpg" alt="" width="48" height="48" draggable="false"><span>חידות</span></button>
-                </div>
-                <button type="button" class="carousel-arrow" data-step="1" aria-label="המשחק הבא" title="המשחק הבא"><img src="assets/carousel-chevron-left.svg" alt="" width="22" height="22"></button>
-            </div>
-            <p class="carousel-status" data-carousel-status role="status" aria-live="polite" aria-atomic="true"></p>
-            <noscript>
-                <nav class="carousel-fallback" aria-label="הורדת המשחקים">
-                    <a href="https://apps.apple.com/il/app/id6802382851">סולם הדגלים</a>
-                    <a href="https://apps.apple.com/il/app/id6806677285">סולם החשבון</a>
-                    <a href="https://apps.apple.com/il/app/id6807340912">סולם האנגלית</a>
-                    <a href="https://apps.apple.com/il/app/id6813171077">הרובוט המבולבל</a>
-                    <a href="https://apps.apple.com/il/app/id6835017597">סולם החידות</a>
-                </nav>
-            </noscript>
-        </section>
-
-        <section class="home-essentials" aria-labelledby="family-title">
-            <div class="section-inner home-essentials-inner">
-                <h2 id="family-title">לפני שמתחילים</h2>
-                <div class="home-questions">
-                    <details open>
-                        <summary>איך עובד המנוי לכל חמש האפליקציות?</summary>
-                        <p>מנוי התוכן המשותף פותח את תוכן הלמידה בדגלים, חשבון, אנגלית, הרובוט וסולם החידות, כל עוד הוא פעיל. לשימוש במנוי במשחקים האחרים מתחברים עם אותו חשבון הורה. המחיר והתנאים מוצגים באפליקציה לפני הרכישה.</p>
-                    </details>
-                    <details>
-                        <summary>אפשר להתחיל בלי מנוי?</summary>
-                        <p>כן. חמשת המסעות, השלבים או הנושאים הראשונים בדגלים, בחשבון ובאנגלית פתוחים בחינם, וברובוט פתוחים שני העולמות הראשונים. גם בסולם החידות יש תוכן חינמי להתחלה. אפשר לשחק בתוכן החינמי בלי הרשמה; הרחבת התוכן זמינה ברכישה בתוך האפליקציה.</p>
-                    </details>
-                    <details>
-                        <summary>באילו מכשירים אפשר לשחק?</summary>
-                        <p>כל חמשת המשחקים זמינים ב־iPhone, ב־iPad וב־Apple TV.</p>
-                    </details>
-                </div>
-            </div>
-        </section>
-    </main>
-
-    <footer id="support" class="site-footer">
-        <div class="footer-inner">
-            <div class="footer-brand">
-                <img src="assets/ladder-learning-logo-144.png" alt="" width="48" height="48">
-                <div><strong>משחקי הסולם</strong><p>למידה שמרגישה כמו התקדמות.</p></div>
-            </div>
-            <nav class="footer-links" aria-label="תמיכה במשחקים"><a href="flag/">סולם הדגלים</a><a href="math/">סולם החשבון</a><a href="english/">סולם האנגלית</a><a href="robot/">הרובוט המבולבל</a><a href="riddle/">סולם החידות</a></nav>
-            <nav class="footer-links" aria-label="קישורים בתחתית העמוד">
-                <a href="beta/">בדיקות בטא</a>
-                <a href="mailto:support.laddergames@gmail.com">יצירת קשר</a>
-                <a href="terms/">תנאי שימוש</a>
-                <a href="privacy/">מדיניות פרטיות</a>
-                <a data-language-switch href="en/" hreflang="en" lang="en">English</a>
-            </nav>
-            <p class="footer-legal">© 2026 Asher Baranes. כל הזכויות שמורות.</p>
+          </div>
+        </details>
+      </article>
+      <article class="game" id="slide-math" aria-labelledby="slide-title-math">
+        <a class="app-store-badge" href="https://apps.apple.com/il/app/id6806677285" aria-label="סולם החשבון, להורדה ב־App Store" tabindex="-1" aria-hidden="true"><picture class="app-icon"><source type="image/avif" srcset="assets/climb/math-168.avif"><img src="assets/climb/math-168.jpg" alt="" width="168" height="168" loading="lazy"></picture></a>
+        <div class="about">
+          <h3 id="slide-title-math"><a href="math/">סולם החשבון</a></h3>
+          <p>מתרגלים חישוב ופתרון תרגילים לאורך 50 שלבים.</p>
+          <strong>5 השלבים הראשונים בחינם</strong>
         </div>
-    </footer>
+        <div class="store"><a class="badge app-store-badge" href="https://apps.apple.com/il/app/id6806677285" aria-label="סולם החשבון, להורדה ב־App Store"><img src="assets/app-store/download-he.svg" width="139" height="48" alt="הורדה ב־App Store"></a><button class="share" type="button"></button></div>
+        <img width="148" height="148" class="qr" loading="lazy" src="assets/climb/qr/math-he.svg" alt="קוד לסריקה באייפון להורדת סולם החשבון">
+        <details class="peek">
+          <summary aria-label="הצצה למשחק סולם החשבון">הצצה <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></summary>
+          <div class="quiz">
+            <div class="sample">
+              <picture>
+                <source type="image/avif" srcset="assets/climb/img/math-360.avif 360w, assets/climb/img/math-600.avif 600w" sizes="(min-width:760px) 260px, 78vw">
+                <img width="480" height="576" src="assets/climb/img/math-480.jpg" alt="על הסולם מופיע התרגיל שבע ועוד שתיים" loading="lazy">
+              </picture>
+            </div>
+            <div class="solve">
+              <h4>מה התוצאה?</h4>
+              <div class="choices" role="group" aria-label="בחירת תשובה">
+                <button type="button" aria-pressed="false">7</button>
+                <button type="button" aria-pressed="false" data-right>9</button>
+                <button type="button" aria-pressed="false">5</button>
+                <button type="button" aria-pressed="false">3</button>
+              </div>
+              <p class="feedback" role="status" data-hint="מתחילים בשבע וסופרים עוד שני צעדים."></p>
+              <details class="solution"><summary>לתשובה ולהסבר</summary><p>מתחילים בשבע, מוסיפים אחת ומקבלים שמונה. עוד אחת, והגענו לתשע.</p></details>
+              <a class="more" href="math/">עוד על סולם החשבון <svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12H4l6-6m-6 6 6 6"/></svg></a>
+            </div>
+          </div>
+        </details>
+      </article>
+      <article class="game" id="slide-english" aria-labelledby="slide-title-english">
+        <a class="app-store-badge" href="https://apps.apple.com/il/app/id6807340912" aria-label="סולם האנגלית, להורדה ב־App Store" tabindex="-1" aria-hidden="true"><picture class="app-icon"><source type="image/avif" srcset="assets/climb/english-168.avif"><img src="assets/climb/english-168.jpg" alt="" width="168" height="168" loading="lazy"></picture></a>
+        <div class="about">
+          <h3 id="slide-title-english"><a href="english/">סולם האנגלית</a></h3>
+          <p>מכירים יותר מ־400 מילים באנגלית ב־50 נושאים.</p>
+          <strong>5 הנושאים הראשונים בחינם</strong>
+        </div>
+        <div class="store"><a class="badge app-store-badge" href="https://apps.apple.com/il/app/id6807340912" aria-label="סולם האנגלית, להורדה ב־App Store"><img src="assets/app-store/download-he.svg" width="139" height="48" alt="הורדה ב־App Store"></a><button class="share" type="button"></button></div>
+        <img width="148" height="148" class="qr" loading="lazy" src="assets/climb/qr/english-he.svg" alt="קוד לסריקה באייפון להורדת סולם האנגלית">
+        <details class="peek">
+          <summary aria-label="הצצה למשחק סולם האנגלית">הצצה <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></summary>
+          <div class="quiz">
+            <div class="sample">
+              <picture>
+                <source type="image/avif" srcset="assets/climb/img/english-360.avif 360w, assets/climb/img/english-600.avif 600w" sizes="(min-width:760px) 260px, 78vw">
+                <img width="480" height="576" src="assets/climb/img/english-480.jpg" alt="המילה dog מעל חתול בכובע קוסם" loading="lazy">
+              </picture>
+            </div>
+            <div class="solve">
+              <h4>מה פירוש המילה?</h4>
+              <div class="choices" role="group" aria-label="בחירת תשובה">
+                <button type="button" aria-pressed="false">שמש</button>
+                <button type="button" aria-pressed="false" data-right>כלב</button>
+                <button type="button" aria-pressed="false">שלום</button>
+                <button type="button" aria-pressed="false">ציפור</button>
+              </div>
+              <p class="feedback" role="status" data-hint="זו חיה שמכשכשת בזנב."></p>
+              <details class="solution"><summary>לתשובה ולהסבר</summary><p>המילה dog פירושה כלב.</p></details>
+              <a class="more" href="english/">עוד על סולם האנגלית <svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12H4l6-6m-6 6 6 6"/></svg></a>
+            </div>
+          </div>
+        </details>
+      </article>
+      <article class="game" id="slide-riddle" aria-labelledby="slide-title-riddle">
+        <a class="app-store-badge" href="https://apps.apple.com/il/app/id6835017597" aria-label="סולם החידות, להורדה ב־App Store" tabindex="-1" aria-hidden="true"><picture class="app-icon"><source type="image/avif" srcset="assets/climb/riddle-168.avif"><img src="assets/climb/riddle-168.jpg" alt="" width="168" height="168" loading="lazy"></picture></a>
+        <div class="about">
+          <h3 id="slide-title-riddle"><a href="riddle/">סולם החידות</a></h3>
+          <p>פותרים חידות חשיבה לגילי <bdi dir="ltr">7–8</bdi> עם הסברים מוקלטים, גם בלי אינטרנט.</p>
+          <strong>מתחילים בחינם</strong>
+        </div>
+        <div class="store"><a class="badge app-store-badge" href="https://apps.apple.com/il/app/id6835017597" aria-label="סולם החידות, להורדה ב־App Store"><img src="assets/app-store/download-he.svg" width="139" height="48" alt="הורדה ב־App Store"></a><button class="share" type="button"></button></div>
+        <img width="148" height="148" class="qr" loading="lazy" src="assets/climb/qr/riddle-he.svg" alt="קוד לסריקה באייפון להורדת סולם החידות">
+        <details class="peek">
+          <summary aria-label="הצצה למשחק סולם החידות">הצצה <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></summary>
+          <div class="quiz puzzle">
+            <div class="sample">
+              <picture>
+                <source type="image/avif" srcset="assets/climb/img/riddle-360.avif 360w, assets/climb/img/riddle-600.avif 600w" sizes="(min-width:760px) 260px, 78vw">
+                <img width="480" height="576" src="assets/climb/img/riddle-480.jpg" alt="בטבלה מימין לשמאל, בשורה הראשונה ריבוע מנוקד, משושה לבן ומעוין מפוספס. בשנייה מעוין מנוקד, ריבוע לבן ומשושה מפוספס. בשלישית צורה חסרה, מעוין לבן וריבוע מפוספס." loading="lazy">
+              </picture>
+            </div>
+            <div class="solve">
+              <h4>איזו צורה חסרה?</h4>
+              <div class="choices" role="group" aria-label="בחירת תשובה">
+                <button type="button" aria-pressed="false">א׳ מעוין עם נקודות</button>
+                <button type="button" aria-pressed="false">ב׳ מעוין לבן</button>
+                <button type="button" aria-pressed="false" data-right>ג׳ משושה עם נקודות</button>
+                <button type="button" aria-pressed="false">ד׳ משושה לבן</button>
+              </div>
+              <p class="feedback" role="status" data-hint="בודקים איזו צורה חסרה בשורה ואיזה צבע יש בטור."></p>
+              <details class="solution"><summary>לתשובה ולהסבר</summary><p>בכל שורה יש מעוין, משושה וריבוע. בכל טור הצורות באותו צבע. לכן בוחרים בתשובה ג׳, משושה עם נקודות.</p></details>
+              <a class="more" href="riddle/">עוד על סולם החידות <svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12H4l6-6m-6 6 6 6"/></svg></a>
+            </div>
+          </div>
+        </details>
+      </article>
+      <article class="game world" id="slide-robot" aria-labelledby="slide-title-robot">
+        <a class="app-store-badge" href="https://apps.apple.com/il/app/id6813171077" aria-label="הרובוט המבולבל, להורדה ב־App Store" tabindex="-1" aria-hidden="true"><picture class="app-icon"><source type="image/avif" srcset="assets/climb/robot-168.avif"><img src="assets/climb/robot-168.jpg" alt="" width="168" height="168" loading="lazy"></picture></a>
+        <div class="about">
+          <h3 id="slide-title-robot"><a href="robot/">הרובוט המבולבל</a></h3>
+          <p>בודקים עם הרובוט מה נכון ומה לא ב־12 עולמות של מדע.</p>
+          <strong>2 העולמות הראשונים בחינם</strong>
+        </div>
+        <div class="store"><a class="badge app-store-badge" href="https://apps.apple.com/il/app/id6813171077" aria-label="הרובוט המבולבל, להורדה ב־App Store"><img src="assets/app-store/download-he.svg" width="139" height="48" alt="הורדה ב־App Store"></a><button class="share" type="button"></button></div>
+        <img width="148" height="148" class="qr" loading="lazy" src="assets/climb/qr/robot-he.svg" alt="קוד לסריקה באייפון להורדת הרובוט המבולבל">
+        <!-- The robot has its own world, so its question waits in its factory and not on the ladder. -->
+        <div class="plant" id="robot-play" data-facts="[[&quot;סוסון ים הוא&quot;, &quot;סוג של סוס.&quot;, 0, &quot;למרות שמו וצורת ראשו, סוסון הים הוא דג.&quot;], [&quot;סוס יכול&quot;, &quot;לנמנם בעמידה.&quot;, 1, &quot;סוסים מסוגלים לעבור חלק משלבי השינה בעמידה.&quot;], [&quot;עננים עשויים&quot;, &quot;מצמר גפן.&quot;, 0, &quot;עננים מורכבים מטיפות מים זעירות או מגבישי קרח שנמצאים באוויר.&quot;], [&quot;לפרפר יש&quot;, &quot;שש רגליים.&quot;, 1, &quot;פרפר הוא חרק, ולחרקים יש שש רגליים.&quot;]]">
+      <picture><source media="(max-width:45em)" srcset="assets/climb/scene/factory-tall.webp"><img src="assets/climb/scene/factory-wide.webp" width="1536" height="1024" alt="" loading="lazy" decoding="async"></picture>
+      <i class="lamp yes" aria-hidden="true"></i><i class="lamp no" aria-hidden="true"></i>
+      <svg class="bot" viewBox="-240 -40 870 790" role="img" aria-label="הרובוט המבולבל על המסוע במפעל, מחזיק שלט עם משפט">
+<g fill="#0b1f1b"><ellipse cx="300" cy="742" rx="172" ry="15" opacity=".22"/><ellipse cx="300" cy="742" rx="138" ry="9" opacity=".3"/></g>
+<g class="arm-l"><image data-href="assets/climb/scene/robot-arm-l.webp" x="132" y="396" width="80" height="261" /></g>
+<image data-href="assets/climb/scene/robot-body.webp" x="137" y="330" width="326" height="418" />
+<g class="sign" transform="rotate(-4 0 250)"><image data-href="assets/climb/scene/robot-sign.webp" x="-238" y="-14" width="480" height="421" /><text x="-68" y="100">סוסון ים הוא</text><text x="-68" y="156">סוג של סוס.</text></g>
+<g class="arm-r"><image data-href="assets/climb/scene/robot-arm-r.webp" x="369" y="396" width="101" height="266" /></g>
+<g class="head"><image data-href="assets/climb/scene/robot-head.webp" x="85" y="-30" width="430" height="382" /><g class="eyelids" fill="#ecd9c4"><circle cx="214" cy="219" r="46"/><circle cx="393" cy="219" r="46"/></g></g></svg>
+      <div class="console"><div>
+        <h4>הרובוט התבלבל. עוזרים לו?</h4><p class="say">קוראים את השלט ובוחרים.</p><p class="fact" aria-live="polite">סוסון ים הוא סוג של סוס.</p>
+        <div class="answers" role="group" aria-label="בחירת תשובה"><button type="button" data-a="1">נכון <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="m5 13 4.5 4.5L19 7"/></svg></button><button type="button" data-a="0">לא נכון <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="m5 13 4.5 4.5L19 7"/></svg></button></div>
+        <p class="why" role="status"></p>
+        <button class="next-fact" type="button">עוד משפט</button>
+      </div></div>
+    </div>
+      </article>
+    </div>
+  </section>
+  <div class="parent-area" id="parents">
+    <div class="wrap info">
+      <section class="parents">
+        <h2 id="family-title">להורים</h2>
+        <p class="safety"><svg aria-hidden="true" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9.5"/><path d="m7 12 3.5 3.5 7-7"/></svg><span>מתחילים בחינם, בלי להירשם ובלי מנוי.</span></p>
+        <p class="safety"><svg aria-hidden="true" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2 4 5v6q0 7 8 11 8-4 8-11V5z"/><path d="m8.5 11.8 2.4 2.5 4.8-5"/></svg><span>אין פרסומות. לפני כל רכישה יש שאלה להורים.</span></p>
+        <p class="safety"><svg aria-hidden="true" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="2"/><rect x="14" y="3" width="7" height="7" rx="2"/><rect x="3" y="14" width="7" height="7" rx="2"/><rect x="14" y="14" width="7" height="7" rx="2"/></svg><span>כשרוצים להמשיך, אפשר לפתוח משחק אחד או לבחור במנוי לכל המשחקים.</span></p>
+        <p class="safety"><svg aria-hidden="true" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="8" height="14" rx="1.8"/><path d="M6 18h.01M6 7V5q0-2 2-2h12q2 0 2 2v10q0 2-2 2h-7m3 0v4m-3 0h6"/></svg><span>משחקים ב־<bdi>iPhone</bdi>, ב־<bdi>iPad</bdi> וב־<bdi>Apple&nbsp;TV</bdi>.</span></p>
+      </section>
+      <section class="faq" id="faq">
+        <h2>שאלות של הורים</h2>
+        <details><summary>מה קורה כשטועים?</summary><p>אפשר לעצור, לחשוב ולענות שוב. בסולם החשבון יש רמזים, ובסולם החידות אפשר גם לשמוע את ההסבר.</p></details>
+        <details><summary>איך משתפים מנוי בין המשחקים?</summary><p>מורידים כל משחק בנפרד ומתחברים בכולם עם אותו חשבון הורה. כל עוד המנוי בתוקף, תוכן הלמידה פתוח בכל המשחקים.</p></details>
+        <details><summary>ואם רוצים רק משחק אחד?</summary><p>בוחרים באפשרות למשחק יחיד בתוך המשחק. בסולם הדגלים, למשל, אפשר לפתוח את שאר המסעות ברכישה חד־פעמית. המחיר והתנאים מוצגים באפליקציה לפני הרכישה.</p></details>
+        <details><summary>במה אפשר לשחק בלי אינטרנט?</summary><p>בסולם החידות אפשר לפתור חידות ולשמוע את ההסברים המוקלטים גם בלי חיבור לאינטרנט.</p></details>
+      </section>
+    </div>
+  </div>
+</main>
+<footer id="support">
+  <div class="wrap foot">
+    <a class="brand" href="./" aria-label="משחקי הסולם, דף הבית"><img src="assets/logo/logo.svg" width="56" height="56" alt=""><span>משחקי הסולם</span></a>
+    <nav aria-label="מידע ותמיכה">
+      <a href="mailto:support.laddergames@gmail.com">יצירת קשר</a>
+      <a href="privacy/">מדיניות פרטיות</a>
+      <a href="terms/">תנאי שימוש</a>
+      <a href="beta/">בדיקות בטא</a>
+    </nav>
+    <small dir="ltr">© 2026 Asher Baranes</small>
+  </div>
+</footer>
+<dialog id="copy" aria-label="העתקת קישור">
+  <form method="dialog"><button aria-label="סגירה"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5l14 14M19 5 5 19"/></svg></button></form>
+  <label>קישור להעתקה<input type="text" dir="ltr" readonly></label>
+</dialog>
+<div class="notice" role="status"></div>
+<dialog id="viewer" aria-label="מסך מהמשחק בהגדלה">
+  <form method="dialog"><button aria-label="סגירה"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5l14 14M19 5 5 19"/></svg></button></form>
+  <div></div>
+</dialog>
 </body>
 </html>

@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 240" aria-label="חתול" width="800" height="960"><defs><radialGradient id="k-cat-head" cx="38%" cy="30%" r="75%"><stop offset="0" stop-color="#FFE2A3"></stop><stop offset="0.55" stop-color="#FFB64E"></stop><stop offset="1" stop-color="#E88A2C"></stop></radialGradient>
+<radialGradient id="k-cat-body" cx="40%" cy="25%" r="80%"><stop offset="0" stop-color="#FFD48A"></stop><stop offset="0.6" stop-color="#FFA640"></stop><stop offset="1" stop-color="#DE7F26"></stop></radialGradient>
+<linearGradient id="k-cat-tail" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFB24A"></stop><stop offset="1" stop-color="#D9772A"></stop></linearGradient>
+<radialGradient id="k-cat-iris" cx="45%" cy="40%" r="60%"><stop offset="0" stop-color="#9BDB72"></stop><stop offset="0.7" stop-color="#3E8E3A"></stop><stop offset="1" stop-color="#245C24"></stop></radialGradient>
+<filter id="k-soft" x="-30%" y="-80%" width="160%" height="260%"><feGaussianBlur stdDeviation="3"></feGaussianBlur></filter>
+<radialGradient id="k-dog-head" cx="38%" cy="30%" r="75%"><stop offset="0" stop-color="#F3CFA6"></stop><stop offset="0.55" stop-color="#D59A66"></stop><stop offset="1" stop-color="#A86B3A"></stop></radialGradient>
+<radialGradient id="k-dog-body" cx="40%" cy="25%" r="80%"><stop offset="0" stop-color="#E6B988"></stop><stop offset="0.6" stop-color="#C98E58"></stop><stop offset="1" stop-color="#9A6234"></stop></radialGradient>
+<linearGradient id="k-dog-ear" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8A5530"></stop><stop offset="1" stop-color="#62391C"></stop></linearGradient>
+<radialGradient id="k-dog-iris" cx="45%" cy="40%" r="60%"><stop offset="0" stop-color="#B07A44"></stop><stop offset="0.7" stop-color="#6B3F1F"></stop><stop offset="1" stop-color="#43260F"></stop></radialGradient>
+<radialGradient id="k-fox-head" cx="38%" cy="28%" r="78%"><stop offset="0" stop-color="#FFB27A"></stop><stop offset="0.55" stop-color="#EE7330"></stop><stop offset="1" stop-color="#BF4E18"></stop></radialGradient>
+<radialGradient id="k-fox-body" cx="40%" cy="25%" r="80%"><stop offset="0" stop-color="#FFA466"></stop><stop offset="0.6" stop-color="#E5672A"></stop><stop offset="1" stop-color="#B9481A"></stop></radialGradient>
+<linearGradient id="k-fox-tail" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#C4521A"></stop><stop offset="1" stop-color="#F28A44"></stop></linearGradient>
+<radialGradient id="k-fox-iris" cx="45%" cy="40%" r="60%"><stop offset="0" stop-color="#F7CF6A"></stop><stop offset="0.7" stop-color="#C98A1A"></stop><stop offset="1" stop-color="#8A5A0E"></stop></radialGradient>
+<radialGradient id="k-owl-head" cx="38%" cy="28%" r="78%"><stop offset="0" stop-color="#B597CF"></stop><stop offset="0.55" stop-color="#7E5E9B"></stop><stop offset="1" stop-color="#523A6B"></stop></radialGradient>
+<radialGradient id="k-owl-body" cx="40%" cy="25%" r="80%"><stop offset="0" stop-color="#A487BE"></stop><stop offset="0.6" stop-color="#755690"></stop><stop offset="1" stop-color="#4E3866"></stop></radialGradient>
+<linearGradient id="k-owl-wing" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6A4E85"></stop><stop offset="1" stop-color="#46315C"></stop></linearGradient>
+<radialGradient id="k-owl-iris" cx="45%" cy="40%" r="60%"><stop offset="0" stop-color="#FFE08A"></stop><stop offset="0.7" stop-color="#F5B83D"></stop><stop offset="1" stop-color="#C98418"></stop></radialGradient>
+<radialGradient id="k-r-metal" cx="40%" cy="25%" r="80%"><stop offset="0" stop-color="#E4ECF5"></stop><stop offset="0.6" stop-color="#A9BBCF"></stop><stop offset="1" stop-color="#7A8DA6"></stop></radialGradient>
+<radialGradient id="k-r-head" cx="38%" cy="30%" r="75%"><stop offset="0" stop-color="#F6F9FC"></stop><stop offset="0.55" stop-color="#CDD8E5"></stop><stop offset="1" stop-color="#94A6BC"></stop></radialGradient>
+<radialGradient id="k-r-led" cx="45%" cy="40%" r="60%"><stop offset="0" stop-color="#E6FDFF"></stop><stop offset="0.55" stop-color="#6BEBFF"></stop><stop offset="1" stop-color="#1FA3D1"></stop></radialGradient>
+<linearGradient id="k-r-rod" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#9AAABD"></stop><stop offset="1" stop-color="#5E6F86"></stop></linearGradient>
+<radialGradient id="k-n-suit" cx="40%" cy="25%" r="80%"><stop offset="0" stop-color="#556080"></stop><stop offset="0.6" stop-color="#2E3550"></stop><stop offset="1" stop-color="#181C2A"></stop></radialGradient>
+<radialGradient id="k-n-head" cx="38%" cy="30%" r="75%"><stop offset="0" stop-color="#5A6480"></stop><stop offset="0.55" stop-color="#2E3550"></stop><stop offset="1" stop-color="#161A26"></stop></radialGradient>
+<linearGradient id="k-n-skin" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FCDCB8"></stop><stop offset="1" stop-color="#EBB98F"></stop></linearGradient>
+<radialGradient id="k-n-iris" cx="45%" cy="40%" r="60%"><stop offset="0" stop-color="#9EDBFF"></stop><stop offset="0.7" stop-color="#2A6BB8"></stop><stop offset="1" stop-color="#1B4479"></stop></radialGradient></defs><ellipse cx="100" cy="224" rx="44" ry="9" fill="#3A2A12" opacity="0.2" filter="url(#k-soft)"></ellipse>
+<g class="sway"><path d="M124 196 C160 198 174 160 162 130 C158 120 148 122 151 133 C160 158 150 182 124 184 Z" fill="url(#k-cat-tail)"></path></g>
+<g class="breathe">
+<rect x="74" y="184" width="13" height="36" rx="6" fill="url(#k-cat-body)" data-limb="leg-l" data-rot="8" data-cx="80" data-cy="204" transform="rotate(8 80 204)"></rect>
+<rect x="113" y="184" width="13" height="36" rx="6" fill="url(#k-cat-body)" data-limb="leg-r" data-rot="-8" data-cx="120" data-cy="204" transform="rotate(-8 120 204)"></rect>
+<ellipse cx="78" cy="221" rx="9" ry="5" fill="#FFF1DC"></ellipse><ellipse cx="122" cy="221" rx="9" ry="5" fill="#FFF1DC"></ellipse>
+<ellipse cx="100" cy="164" rx="31" ry="38" fill="url(#k-cat-body)"></ellipse>
+<ellipse cx="100" cy="174" rx="18" ry="24" fill="#FFF1DC" opacity="0.92"></ellipse>
+<rect x="55" y="147" width="11" height="38" rx="5.5" fill="url(#k-cat-body)" data-limb="arm-l" data-rot="20" data-cx="61" data-cy="168" transform="rotate(20 61 168)"></rect>
+<rect x="134" y="147" width="11" height="38" rx="5.5" fill="url(#k-cat-body)" data-limb="arm-r" data-rot="-20" data-cx="139" data-cy="168" transform="rotate(-20 139 168)"></rect>
+<path d="M60 96 Q62 60 70 52 Q80 66 94 82 Z" fill="#F2992F"></path><path d="M67 88 Q68 66 72 60 Q79 72 87 82 Z" fill="#FFB8B0"></path>
+<path d="M140 96 Q138 60 130 52 Q120 66 106 82 Z" fill="#F2992F"></path><path d="M133 88 Q132 66 128 60 Q121 72 113 82 Z" fill="#FFB8B0"></path>
+<ellipse cx="100" cy="114" rx="41" ry="37" fill="url(#k-cat-head)"></ellipse>
+<path d="M100 79 v10 M90 81 v8 M110 81 v8" stroke="#E0832A" stroke-width="3.2" stroke-linecap="round"></path>
+<ellipse cx="74" cy="128" rx="7" ry="4" fill="#FF8A7A" opacity="0.35"></ellipse><ellipse cx="126" cy="128" rx="7" ry="4" fill="#FF8A7A" opacity="0.35"></ellipse>
+<ellipse cx="92" cy="131" rx="11" ry="8" fill="#FFF4E2"></ellipse><ellipse cx="108" cy="131" rx="11" ry="8" fill="#FFF4E2"></ellipse>
+<g class="blink">
+<ellipse cx="84" cy="110" rx="10" ry="11" fill="#FFFFFF"></ellipse><ellipse cx="116" cy="110" rx="10" ry="11" fill="#FFFFFF"></ellipse>
+<g class="look">
+<circle cx="85" cy="111" r="7.5" fill="url(#k-cat-iris)"></circle><circle cx="115" cy="111" r="7.5" fill="url(#k-cat-iris)"></circle>
+<ellipse cx="85" cy="111" rx="3" ry="5.5" fill="#10140F"></ellipse><ellipse cx="115" cy="111" rx="3" ry="5.5" fill="#10140F"></ellipse>
+<circle cx="82" cy="107" r="2.6" fill="#FFFFFF"></circle><circle cx="112" cy="107" r="2.6" fill="#FFFFFF"></circle>
+</g>
+</g>
+<path d="M95 124 Q100 121 105 124 Q102 129 100 130 Q98 129 95 124 Z" fill="#E8707A"></path>
+<path d="M100 130 v3 M100 133 q-5 5 -9 1 M100 133 q5 5 9 1" stroke="#6B3A1E" stroke-width="2" stroke-linecap="round" fill="none"></path>
+<path d="M84 131 L60 127 M84 135 L60 137 M116 131 L140 127 M116 135 L140 137" stroke="#7A4A22" stroke-opacity="0.45" stroke-width="1.4" stroke-linecap="round"></path>
+<rect x="71" y="148" width="58" height="9" rx="4.5" fill="#149E8C"></rect>
+</g></svg>

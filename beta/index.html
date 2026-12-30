@@ -1,50 +1,56 @@
 <!doctype html>
 <html lang="he" dir="rtl">
 <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="הרשמה מבוקרת לבדיקות הבטא של סולם הדגלים, סולם החשבון, סולם האנגלית והרובוט המבולבל ב־TestFlight.">
-    <title>בדיקות בטא | משחקי הסולם</title>
-    <link rel="canonical" href="https://asherun.github.io/ladder-apps-beta-site/beta/">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#fefefe">
+  <title>בדיקות בטא | משחקי הסולם</title>
+  <meta name="description" content="הרשמה מבוקרת לבדיקות הבטא של סולם הדגלים, סולם החשבון, סולם האנגלית והרובוט המבולבל ב־TestFlight.">
+  <link rel="canonical" href="https://asherun.github.io/ladder-apps-beta-site/beta/">
+  <link rel="icon" type="image/png" sizes="32x32" href="../assets/logo/favicon-32.png">
+  <link rel="icon" type="image/png" sizes="48x48" href="../assets/logo/favicon-48.png">
+  <link rel="icon" type="image/svg+xml" sizes="any" href="../assets/logo/logo-small.svg">
+  <link rel="apple-touch-icon" href="../assets/logo/apple-touch-icon.png">
+  <link rel="preload" as="font" type="font/woff2" href="../assets/fonts/rubik-hebrew.woff2" crossorigin>
+  <link rel="stylesheet" href="../assets/climb.css?v=20261229-3">
+  <link rel="stylesheet" href="../assets/beta.css?v=20261229-2">
+  <script src="../assets/climb.js?v=20261229-1" defer></script>
+  <script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>
+  <script src="../assets/beta.js?v=20261120-2" defer></script>
+
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="משחקי הסולם">
     <meta property="og:locale" content="he_IL">
     <meta property="og:locale:alternate" content="en_US">
-    <meta property="og:title" content="מצטרפים לבדיקות הבטא | משחקי הסולם">
-    <meta property="og:description" content="הצטרפו לרשימת ההמתנה המבוקרת ובדקו את סולם הדגלים, סולם החשבון, סולם האנגלית והרובוט המבולבל ב־TestFlight.">
+    <meta property="og:title" content="בדיקות בטא | משחקי הסולם">
+    <meta property="og:description" content="הרשמה מבוקרת לבדיקות הבטא של סולם הדגלים, סולם החשבון, סולם האנגלית והרובוט המבולבל ב־TestFlight.">
     <meta property="og:url" content="https://asherun.github.io/ladder-apps-beta-site/beta/">
-    <meta property="og:image" content="https://asherun.github.io/ladder-apps-beta-site/assets/beta-family-hero.jpg">
-    <meta property="og:image:secure_url" content="https://asherun.github.io/ladder-apps-beta-site/assets/beta-family-hero.jpg">
+    <meta property="og:image" content="https://asherun.github.io/ladder-apps-beta-site/assets/share-he.jpg">
+    <meta property="og:image:secure_url" content="https://asherun.github.io/ladder-apps-beta-site/assets/share-he.jpg">
     <meta property="og:image:type" content="image/jpeg">
-    <meta property="og:image:width" content="1800">
-    <meta property="og:image:height" content="900">
-    <meta property="og:image:alt" content="בדיקות הבטא של סולם הדגלים, סולם החשבון וסולם האנגלית">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="משחקי הסולם. לומדים, מתרגלים, מטפסים להצלחה. חתול ושועל מטפסים בסולם אל כוכב, ינשוף עף לידם, ולמטה מעודדים כלב, רובוט אפור, נינג׳ה והרובוט המבולבל.">
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="מצטרפים לבדיקות הבטא | משחקי הסולם">
-    <meta name="twitter:description" content="הצטרפו לרשימת ההמתנה המבוקרת ובדקו את ארבעת המשחקים ב־TestFlight.">
-    <meta name="twitter:image" content="https://asherun.github.io/ladder-apps-beta-site/assets/beta-family-hero.jpg">
-    <meta name="twitter:image:alt" content="בדיקות הבטא של סולם הדגלים, סולם החשבון וסולם האנגלית">
-    <link rel="icon" href="../assets/ladder-learning-logo-144.png">
-    <link rel="stylesheet" href="../assets/styles.css?v=20261022-1">
-    <link rel="stylesheet" href="../assets/beta.css?v=20261016-2">
-    <script src="../assets/site.js?v=20261022-1" defer></script>
-    <script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>
-    <script src="../assets/beta.js?v=20261120-2" defer></script>
+    <meta name="twitter:title" content="בדיקות בטא | משחקי הסולם">
+    <meta name="twitter:description" content="הרשמה מבוקרת לבדיקות הבטא של סולם הדגלים, סולם החשבון, סולם האנגלית והרובוט המבולבל ב־TestFlight.">
+    <meta name="twitter:image" content="https://asherun.github.io/ladder-apps-beta-site/assets/share-he.jpg">
+    <meta name="twitter:image:alt" content="משחקי הסולם. לומדים, מתרגלים, מטפסים להצלחה. חתול ושועל מטפסים בסולם אל כוכב, ינשוף עף לידם, ולמטה מעודדים כלב, רובוט אפור, נינג׳ה והרובוט המבולבל.">
     <script src="../assets/language.js?v=20261120-2" data-locale-endpoint="https://ladder-beta-waitlist.ladder-learning-games.workers.dev/v1/site-language" defer></script>
 </head>
 <body class="beta-page">
-    <a class="skip-link" href="#main-content">דילוג לתוכן</a>
-    <header class="site-header">
-        <div class="header-inner">
-            <a class="brand" href="../" aria-label="משחקי הסולם, דף הבית"><img src="../assets/ladder-learning-logo-144.png" alt="" width="48" height="48"><span>משחקי הסולם</span></a>
-            <nav class="site-nav" aria-label="ניווט ראשי">
-                <a href="../#games-title">המשחקים</a><a href="./" aria-current="page">בדיקות בטא</a><a href="../terms/">תנאי שימוש</a><a href="../privacy/">פרטיות</a>
-            </nav>
-            <div class="header-actions"><a class="language-switch" data-language-switch href="../en/beta/" hreflang="en" lang="en" aria-label="Switch to English">EN</a></div>
-        </div>
-    </header>
-
-    <main id="main-content">
+<a class="skip" href="#main-content">דילוג לתוכן</a>
+<header>
+  <div class="wrap bar">
+    <a class="brand" href="../" aria-label="משחקי הסולם, דף הבית"><img src="../assets/logo/logo.svg" width="56" height="56" alt=""><span>משחקי הסולם</span></a>
+    <nav aria-label="ניווט ראשי">
+      <a href="../#games-title">המשחקים</a>
+      <a href="../#family-title">להורים</a>
+    </nav>
+    <a class="lang" data-language-switch href="../en/beta/" hreflang="en" lang="en" dir="ltr" aria-label="Switch to English"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9.6"/><ellipse cx="12" cy="12" rx="4.3" ry="9.6"/><path d="M2.4 12h19.2"/></svg><span>EN</span></a>
+  </div>
+</header>
+<main id="main-content">
         <section class="beta-hero" aria-labelledby="beta-title">
             <div class="beta-hero-inner">
                 <p class="eyebrow">משחקי הסולם · TestFlight</p>
@@ -67,10 +73,10 @@
                         <fieldset aria-describedby="appsError">
                             <legend>אילו משחקים תרצו לבדוק?</legend>
                             <div class="game-choice-grid">
-                                <label class="game-choice"><input type="checkbox" name="apps" value="flag-ladder"><img src="../assets/flag-ladder-144.jpg" alt="" width="48" height="48"><span><strong>סולם הדגלים</strong><small>194 דגלים ב־20 מסעות</small></span></label>
-                                <label class="game-choice"><input type="checkbox" name="apps" value="math-ladder"><img src="../assets/math-ladder-144.jpg" alt="" width="48" height="48"><span><strong>סולם החשבון</strong><small>500 תרגילים ב־50 שלבים</small></span></label>
-                                <label class="game-choice"><input type="checkbox" name="apps" value="english-ladder"><img src="../assets/english-ladder-144.jpg" alt="" width="48" height="48"><span><strong>סולם האנגלית</strong><small>מעל 400 מילים ב־50 נושאים</small></span></label>
-                                <label class="game-choice"><input type="checkbox" name="apps" value="confused-robot"><img src="../assets/confused-robot-144.jpg" alt="" width="48" height="48"><span><strong>הרובוט המבולבל</strong><small>משחק שאלות נכון או לא נכון</small></span></label>
+                                <label class="game-choice"><input type="checkbox" name="apps" value="flag-ladder"><picture><source type="image/avif" srcset="../assets/climb/flag-168.avif"><img src="../assets/climb/flag-168.jpg" alt="" width="48" height="48"></picture><span><strong>סולם הדגלים</strong><small>194 דגלים ב־20 מסעות</small></span></label>
+                                <label class="game-choice"><input type="checkbox" name="apps" value="math-ladder"><picture><source type="image/avif" srcset="../assets/climb/math-168.avif"><img src="../assets/climb/math-168.jpg" alt="" width="48" height="48"></picture><span><strong>סולם החשבון</strong><small>500 תרגילים ב־50 שלבים</small></span></label>
+                                <label class="game-choice"><input type="checkbox" name="apps" value="english-ladder"><picture><source type="image/avif" srcset="../assets/climb/english-168.avif"><img src="../assets/climb/english-168.jpg" alt="" width="48" height="48"></picture><span><strong>סולם האנגלית</strong><small>מעל 400 מילים ב־50 נושאים</small></span></label>
+                                <label class="game-choice"><input type="checkbox" name="apps" value="confused-robot"><picture><source type="image/avif" srcset="../assets/climb/robot-168.avif"><img src="../assets/climb/robot-168.jpg" alt="" width="48" height="48"></picture><span><strong>הרובוט המבולבל</strong><small>משחק שאלות נכון או לא נכון</small></span></label>
                             </div>
                             <p class="field-error" id="appsError"></p>
                         </fieldset>
@@ -94,7 +100,7 @@
 
                         <label class="consent-row"><input type="checkbox" name="adultConsent" required><span>אני מבוגר/ת, קראתי את <a href="../privacy/">מדיניות הפרטיות</a> ואת <a href="../terms/">תנאי השימוש</a>, ומאשר/ת לקבל פנייה והזמנת TestFlight לצורך בדיקת הבטא.</span></label>
                         <div class="captcha-block"><div class="cf-turnstile" data-sitekey="0x4AAAAAAElNZEe9psH0lB-2" data-action="beta_signup" data-theme="light" data-language="he" data-size="flexible"></div><p class="field-error" id="captchaError"></p><small>בדיקת האבטחה מסייעת לנו לחסום הרשמות אוטומטיות כוזבות.</small></div>
-                        <button class="primary-action form-submit" type="submit">שליחת בקשת הצטרפות</button>
+                        <button class="button form-submit" type="submit">שליחת בקשת הצטרפות</button>
                         <p id="formStatus" class="form-status" role="status" aria-live="polite"></p>
                     </form>
 
@@ -112,11 +118,21 @@
                 <details><summary>איך מקבלים גישה לבטא?</summary><p>לאחר בדיקה ואישור של הבקשה, נשלחת הזמנת TestFlight אישית לדוא״ל של חשבון Apple שציינתם. אין קישור הצטרפות ציבורי. אחרי המשחק אפשר לשלוח משוב מתוך TestFlight.</p></details>
                 <details><summary>האם הרכישות בבטא כרוכות בתשלום?</summary><p>רכישות מתוך גרסת TestFlight אינן מחויבות. עשוי להופיע מחיר מקומי לבדיקת תהליך הרכישה, אך Apple מסמנת את העסקה כעסקת בדיקה. בגרסת App Store הרגילה, רכישות ומנויים מחויבים לפי התנאים שמציגה Apple.</p></details>
                 <details><summary>איזה מידע כדאי לכלול במשוב?</summary><p>שם המשחק, הפלטפורמה, דגם המכשיר, גרסת המערכת ומה קרה במסך. אין לצרף פרטים, תמונות או הקלטות של ילדים. אפשר לשחק יחד, אך ההזמנה, החשבון והמשוב נשארים בידי המבוגר. מידע נוסף ב<a href="../privacy/">מדיניות הפרטיות</a>.</p></details>
-                <div class="beta-store-link"><p>רוצים לשחק בגרסאות שכבר יצאו?</p><a class="text-action" href="../#games-title">למשחקים ב־App Store</a></div>
+                <div class="beta-store-link"><p>רוצים לשחק בגרסאות שכבר יצאו?</p><a class="button" href="../#games-title">למשחקים ב־App Store</a></div>
             </section>
         </div>
     </main>
-
-    <footer class="site-footer"><div class="footer-inner"><div class="footer-brand"><img src="../assets/ladder-learning-logo-144.png" alt="" width="48" height="48"><div><strong>משחקי הסולם</strong><p>למידה שמרגישה כמו התקדמות.</p></div></div><nav class="footer-links" aria-label="קישורים בתחתית העמוד"><a href="../">המשחקים</a><a href="mailto:support.laddergames@gmail.com">יצירת קשר</a><a href="../terms/">תנאי שימוש</a><a href="../privacy/">מדיניות פרטיות</a><a data-language-switch href="../en/beta/" hreflang="en" lang="en">English</a></nav><p class="footer-legal">© 2026 Asher Baranes. כל הזכויות שמורות.</p></div></footer>
+<footer>
+  <div class="wrap foot">
+    <a class="brand" href="../" aria-label="משחקי הסולם, דף הבית"><img src="../assets/logo/logo.svg" width="56" height="56" alt=""><span>משחקי הסולם</span></a>
+    <nav aria-label="מידע ותמיכה">
+      <a href="mailto:support.laddergames@gmail.com">יצירת קשר</a>
+      <a href="../privacy/">מדיניות פרטיות</a>
+      <a href="../terms/">תנאי שימוש</a>
+      <a href="../beta/">בדיקות בטא</a>
+    </nav>
+    <small dir="ltr">© 2026 Asher Baranes</small>
+  </div>
+</footer>
 </body>
 </html>
